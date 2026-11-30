@@ -21,5 +21,5 @@ var searchData=
   ['runscript_18',['RunScript',['../class_bio_g_t_k_1_1_scripting.html#ae7b5565ce4cb7603cdfef5dda2c67337',1,'BioGTK::Scripting']]],
   ['runscriptfile_19',['RunScriptFile',['../class_bio_g_t_k_1_1_scripting.html#a26613fcf836d75036252c1ec686a1702',1,'BioGTK::Scripting']]],
   ['runstring_20',['RunString',['../class_bio_g_t_k_1_1_scripting_1_1_script.html#adb36538f8ad614b6ff2c3620d3a6ccb7',1,'BioGTK.Scripting.Script.RunString()'],['../class_bio_g_t_k_1_1_scripting.html#a70549e585998e0dc05ab8c4d4240df27',1,'BioGTK.Scripting.RunString()']]],
-  ['runtime_20install_21',['.NET Runtime Install',['../index.html#autotoc_md6',1,'']]]
+  ['runtime_20install_21',['.NET Runtime Install',['../index.html#dotnet-runtime-install',1,'']]]
 ];

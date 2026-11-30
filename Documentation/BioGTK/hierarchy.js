@@ -25,9 +25,9 @@ var hierarchy =
     [ "GLArea", null, [
       [ "BioGTK.SlideGLArea", "class_bio_g_t_k_1_1_slide_g_l_area.html", null ]
     ] ],
+    [ "build-macos-dmg.GtkBundle", "classbuild-macos-dmg_1_1_gtk_bundle.html", null ],
     [ "IDisposable", null, [
       [ "BioGTK.MaskData", "class_bio_g_t_k_1_1_mask_data.html", null ],
-      [ "BioGTK.MicroSAM", "class_bio_g_t_k_1_1_micro_s_a_m.html", null ],
       [ "BioGTK.SAM", "class_bio_g_t_k_1_1_s_a_m.html", [
         [ "BioGTK.MicroSAM", "class_bio_g_t_k_1_1_micro_s_a_m.html", null ]
       ] ],
@@ -39,6 +39,10 @@ var hierarchy =
     [ "BioGTK.Updater.GitHubFile.Links", "class_bio_g_t_k_1_1_updater_1_1_git_hub_file_1_1_links.html", null ],
     [ "BioGTK.MaskPromotion", "class_bio_g_t_k_1_1_mask_promotion.html", null ],
     [ "BioGTK.ML.ML.Model", "class_bio_g_t_k_1_1_m_l_1_1_m_l_1_1_model.html", null ],
+    [ "torch.nn.Module", null, [
+      [ "export_micro_sam2.ImageEncoder", "classexport__micro__sam2_1_1_image_encoder.html", null ],
+      [ "export_micro_sam2.PromptDecoder", "classexport__micro__sam2_1_1_prompt_decoder.html", null ]
+    ] ],
     [ "BioGTK.Objectives.Objective", "class_bio_g_t_k_1_1_objectives_1_1_objective.html", null ],
     [ "BioGTK.Objectives", "class_bio_g_t_k_1_1_objectives.html", null ],
     [ "BioGTK.AI.OllamaChatService", "class_bio_g_t_k_1_1_a_i_1_1_ollama_chat_service.html", null ],

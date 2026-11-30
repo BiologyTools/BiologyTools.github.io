@@ -61,5 +61,12 @@ var annotated_dup =
       [ "Transforms", "class_bio_g_t_k_1_1_transforms.html", "class_bio_g_t_k_1_1_transforms" ],
       [ "Updater", "class_bio_g_t_k_1_1_updater.html", "class_bio_g_t_k_1_1_updater" ],
       [ "YesNoDialog", "class_bio_g_t_k_1_1_yes_no_dialog.html", null ]
+    ] ],
+    [ "build-macos-dmg", null, [
+      [ "GtkBundle", "classbuild-macos-dmg_1_1_gtk_bundle.html", null ]
+    ] ],
+    [ "export_micro_sam2", "namespaceexport__micro__sam2.html", [
+      [ "ImageEncoder", "classexport__micro__sam2_1_1_image_encoder.html", null ],
+      [ "PromptDecoder", "classexport__micro__sam2_1_1_prompt_decoder.html", null ]
     ] ]
 ];

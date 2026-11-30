@@ -68,7 +68,7 @@
   <td id="projectlogo"><img alt="Logo" src="bio.png"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">BioGTK
-   &#160;<span id="projectnumber">6.7.0</span>
+   &#160;<span id="projectnumber">6.8.2</span>
    </div>
    <div id="projectbrief">A .NET library &amp; program for annotating, editing various microscopy imaging formats using Bioformats supported images. Including whole slide, pyramidal, and series.</div>
   </td>
@@ -193,18 +193,25 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_about_8cs_source.html#l00041">41</a> of file <a class="el" href="_about_8cs_source.html">About.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   41</span>                                                        : base(handle)</div>
-<div class="line"><span class="lineno">   42</span>        {</div>
-<div class="line"><span class="lineno">   43</span>            _builder = builder;</div>
-<div class="line"><span class="lineno">   44</span>            builder.Autoconnect(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">   45</span>            <span class="keywordtype">string</span> s = System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span>;</div>
-<div class="line"><span class="lineno">   46</span>            pixbuf = <span class="keyword">new</span> Pixbuf(s + <span class="stringliteral">&quot;Images/banner.jpg&quot;</span>);</div>
-<div class="line"><span class="lineno">   47</span>            label.Text = <span class="stringliteral">&quot;Bio-Formats version:&quot;</span> + loci.formats.FormatTools.VERSION + <span class="stringliteral">&quot; , BioGTK &quot;</span> + System.Reflection.Assembly.GetExecutingAssembly().GetName().Version.ToString() + <span class="stringliteral">&quot; by Erik Repo, Github.com/BiologyTools/BioGTK.&quot;</span>;</div>
-<div class="line"><span class="lineno">   48</span>            image.Drawn += Image_Drawn;</div>
-<div class="line"><span class="lineno">   49</span>            this.DeleteEvent += About_DeleteEvent;</div>
-<div class="line"><span class="lineno">   50</span>            App.ApplyStyles(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">   51</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="_about_8cs_source.html#l00042">42</a> of file <a class="el" href="_about_8cs_source.html">About.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   42</span>                                                        : base(handle)</div>
+<div class="line"><span class="lineno">   43</span>        {</div>
+<div class="line"><span class="lineno">   44</span>            _builder = builder;</div>
+<div class="line"><span class="lineno">   45</span>            builder.Autoconnect(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">   46</span>            <span class="keywordtype">string</span> s = System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span>;</div>
+<div class="line"><span class="lineno">   47</span>            pixbuf = <span class="keyword">new</span> Pixbuf(s + <span class="stringliteral">&quot;Images/banner.jpg&quot;</span>);</div>
+<div class="line"><span class="lineno">   48</span>            <span class="comment">// Reading FormatTools.VERSION runs Bio-Formats&#39; Java static initializers. Keep the</span></div>
+<div class="line"><span class="lineno">   49</span>            <span class="comment">// About window independent of IKVM initialization so an optional version label can</span></div>
+<div class="line"><span class="lineno">   50</span>            <span class="comment">// never prevent the application from starting.</span></div>
+<div class="line"><span class="lineno">   51</span>            <span class="keywordtype">string</span> bioFormatsVersion = typeof(BioFormats::loci.formats.FormatTools)</div>
+<div class="line"><span class="lineno">   52</span>                .Assembly.GetName().Version?.ToString() ?? <span class="stringliteral">&quot;unknown&quot;</span>;</div>
+<div class="line"><span class="lineno">   53</span>            <span class="keywordtype">string</span> bioGtkVersion = System.Reflection.Assembly.GetExecutingAssembly()</div>
+<div class="line"><span class="lineno">   54</span>                .GetName().Version?.ToString() ?? <span class="stringliteral">&quot;unknown&quot;</span>;</div>
+<div class="line"><span class="lineno">   55</span>            label.Text = $<span class="stringliteral">&quot;Bio-Formats version: {bioFormatsVersion}, BioGTK {bioGtkVersion} by Erik Repo, Github.com/BiologyTools/BioGTK.&quot;</span>;</div>
+<div class="line"><span class="lineno">   56</span>            image.Drawn += Image_Drawn;</div>
+<div class="line"><span class="lineno">   57</span>            this.DeleteEvent += About_DeleteEvent;</div>
+<div class="line"><span class="lineno">   58</span>            App.ApplyStyles(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">   59</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -236,9 +243,10 @@ Protected Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_about_8cs_source.html#l00033">33</a> of file <a class="el" href="_about_8cs_source.html">About.cs</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   34</span>        {</div>
-<div class="line"><span class="lineno">   35</span>            Builder builder = <span class="keyword">new</span> Builder(<span class="keyword">new</span> FileStream(System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span> + <span class="stringliteral">&quot;Glade/About.glade&quot;</span>, FileMode.Open));</div>
-<div class="line"><span class="lineno">   36</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> About(builder, builder.GetObject(<span class="stringliteral">&quot;about&quot;</span>).Handle);</div>
-<div class="line"><span class="lineno">   37</span>        }</div>
+<div class="line"><span class="lineno">   35</span>            <span class="keyword">using </span>var gladeStream = <span class="keyword">new</span> FileStream(System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span> + <span class="stringliteral">&quot;Glade/About.glade&quot;</span>, FileMode.Open, FileAccess.Read, FileShare.Read);</div>
+<div class="line"><span class="lineno">   36</span>            Builder builder = <span class="keyword">new</span> Builder(gladeStream);</div>
+<div class="line"><span class="lineno">   37</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> About(builder, builder.GetObject(<span class="stringliteral">&quot;about&quot;</span>).Handle);</div>
+<div class="line"><span class="lineno">   38</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>

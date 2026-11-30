@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['windows_20installation_0',['Windows Installation',['../index.html#autotoc_md8',1,'']]]
+  ['windows_20installation_0',['Windows Installation',['../index.html#windows-installation',1,'']]]
 ];

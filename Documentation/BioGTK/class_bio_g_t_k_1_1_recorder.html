@@ -68,7 +68,7 @@
   <td id="projectlogo"><img alt="Logo" src="bio.png"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">BioGTK
-   &#160;<span id="projectnumber">6.7.0</span>
+   &#160;<span id="projectnumber">6.8.2</span>
    </div>
    <div id="projectbrief">A .NET library &amp; program for annotating, editing various microscopy imaging formats using Bioformats supported images. Including whole slide, pyramidal, and series.</div>
   </td>
@@ -202,15 +202,15 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_recorder_8cs_source.html#l00051">51</a> of file <a class="el" href="_recorder_8cs_source.html">Recorder.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   51</span>                                                           : base(handle)</div>
-<div class="line"><span class="lineno">   52</span>        {</div>
-<div class="line"><span class="lineno">   53</span>            _builder = builder;</div>
-<div class="line"><span class="lineno">   54</span>            builder.Autoconnect(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">   55</span>            <a class="code hl_function" href="#a7a46dceed9165601fa0ec325e3cfe353">SetupHandlers</a>();</div>
-<div class="line"><span class="lineno">   56</span>            App.ApplyStyles(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">   57</span>        }</div>
-<div class="ttc" id="aclass_bio_g_t_k_1_1_recorder_html_a7a46dceed9165601fa0ec325e3cfe353"><div class="ttname"><a href="#a7a46dceed9165601fa0ec325e3cfe353">BioGTK.Recorder.SetupHandlers</a></div><div class="ttdeci">void SetupHandlers()</div><div class="ttdoc">It sets up the event handlers for the delete event and the clear button.</div><div class="ttdef"><b>Definition</b> <a href="_recorder_8cs_source.html#l00065">Recorder.cs:65</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_recorder_8cs_source.html#l00052">52</a> of file <a class="el" href="_recorder_8cs_source.html">Recorder.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>                                                           : base(handle)</div>
+<div class="line"><span class="lineno">   53</span>        {</div>
+<div class="line"><span class="lineno">   54</span>            _builder = builder;</div>
+<div class="line"><span class="lineno">   55</span>            builder.Autoconnect(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">   56</span>            <a class="code hl_function" href="#a7a46dceed9165601fa0ec325e3cfe353">SetupHandlers</a>();</div>
+<div class="line"><span class="lineno">   57</span>            App.ApplyStyles(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">   58</span>        }</div>
+<div class="ttc" id="aclass_bio_g_t_k_1_1_recorder_html_a7a46dceed9165601fa0ec325e3cfe353"><div class="ttname"><a href="#a7a46dceed9165601fa0ec325e3cfe353">BioGTK.Recorder.SetupHandlers</a></div><div class="ttdeci">void SetupHandlers()</div><div class="ttdoc">It sets up the event handlers for the delete event and the clear button.</div><div class="ttdef"><b>Definition</b> <a href="_recorder_8cs_source.html#l00066">Recorder.cs:66</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -244,9 +244,10 @@ Properties</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_recorder_8cs_source.html#l00044">44</a> of file <a class="el" href="_recorder_8cs_source.html">Recorder.cs</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   45</span>        {</div>
-<div class="line"><span class="lineno">   46</span>            Builder builder = <span class="keyword">new</span> Builder(<span class="keyword">new</span> FileStream(System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span> + <span class="stringliteral">&quot;Glade/Recorder.glade&quot;</span>, FileMode.Open));</div>
-<div class="line"><span class="lineno">   47</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> Recorder(builder, builder.GetObject(<span class="stringliteral">&quot;recorderWindow&quot;</span>).Handle);</div>
-<div class="line"><span class="lineno">   48</span>        }</div>
+<div class="line"><span class="lineno">   46</span>            <span class="keyword">using </span>var gladeStream = <span class="keyword">new</span> FileStream(System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span> + <span class="stringliteral">&quot;Glade/Recorder.glade&quot;</span>, FileMode.Open, FileAccess.Read, FileShare.Read);</div>
+<div class="line"><span class="lineno">   47</span>            Builder builder = <span class="keyword">new</span> Builder(gladeStream);</div>
+<div class="line"><span class="lineno">   48</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> Recorder(builder, builder.GetObject(<span class="stringliteral">&quot;recorderWindow&quot;</span>).Handle);</div>
+<div class="line"><span class="lineno">   49</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -275,13 +276,14 @@ Properties</h2></td></tr>
 
 <p>It sets up the event handlers for the delete event and the clear button. </p>
 
-<p class="definition">Definition at line <a class="el" href="_recorder_8cs_source.html#l00065">65</a> of file <a class="el" href="_recorder_8cs_source.html">Recorder.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>        {</div>
-<div class="line"><span class="lineno">   67</span>            clearBut.Clicked += ClearBut_Clicked;</div>
-<div class="line"><span class="lineno">   68</span>            copyBut.Clicked += CopyBut_Clicked;</div>
-<div class="line"><span class="lineno">   69</span>            internalBox.Activated += InternalBox_Activated;</div>
-<div class="line"><span class="lineno">   70</span>            this.FocusInEvent += Recorder_FocusActivated;</div>
-<div class="line"><span class="lineno">   71</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="_recorder_8cs_source.html#l00066">66</a> of file <a class="el" href="_recorder_8cs_source.html">Recorder.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   67</span>        {</div>
+<div class="line"><span class="lineno">   68</span>            clearBut.Clicked += ClearBut_Clicked;</div>
+<div class="line"><span class="lineno">   69</span>            copyBut.Clicked += CopyBut_Clicked;</div>
+<div class="line"><span class="lineno">   70</span>            internalBox.Activated += InternalBox_Activated;</div>
+<div class="line"><span class="lineno">   71</span>            this.FocusInEvent += Recorder_FocusActivated;</div>
+<div class="line"><span class="lineno">   72</span>            this.DeleteEvent += Recorder_DeleteEvent;</div>
+<div class="line"><span class="lineno">   73</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>

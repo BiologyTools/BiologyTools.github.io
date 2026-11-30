@@ -68,7 +68,7 @@
   <td id="projectlogo"><img alt="Logo" src="bio.png"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">BioGTK
-   &#160;<span id="projectnumber">6.7.0</span>
+   &#160;<span id="projectnumber">6.8.2</span>
    </div>
    <div id="projectbrief">A .NET library &amp; program for annotating, editing various microscopy imaging formats using Bioformats supported images. Including whole slide, pyramidal, and series.</div>
   </td>
@@ -220,16 +220,17 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_progress_8cs_source.html#l00103">103</a> of file <a class="el" href="_progress_8cs_source.html">Progress.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  103</span>                                                                                                      : base(handle)</div>
-<div class="line"><span class="lineno">  104</span>        {</div>
-<div class="line"><span class="lineno">  105</span>            _builder = builder;</div>
-<div class="line"><span class="lineno">  106</span>            builder.Autoconnect(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">  107</span>            this.Title = title;</div>
-<div class="line"><span class="lineno">  108</span>            this.statusLabel.Text = status;</div>
-<div class="line"><span class="lineno">  109</span>            this.progLabel.Text = state;</div>
-<div class="line"><span class="lineno">  110</span>            App.ApplyStyles(<span class="keyword">this</span>);</div>
-<div class="line"><span class="lineno">  111</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="_progress_8cs_source.html#l00112">112</a> of file <a class="el" href="_progress_8cs_source.html">Progress.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  112</span>                                                                                                      : base(handle)</div>
+<div class="line"><span class="lineno">  113</span>        {</div>
+<div class="line"><span class="lineno">  114</span>            _builder = builder;</div>
+<div class="line"><span class="lineno">  115</span>            builder.Autoconnect(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">  116</span>            this.Title = title;</div>
+<div class="line"><span class="lineno">  117</span>            this.statusLabel.Text = status;</div>
+<div class="line"><span class="lineno">  118</span>            this.progLabel.Text = state;</div>
+<div class="line"><span class="lineno">  119</span>            DeleteEvent += Progress_DeleteEvent;</div>
+<div class="line"><span class="lineno">  120</span>            App.ApplyStyles(<span class="keyword">this</span>);</div>
+<div class="line"><span class="lineno">  121</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -266,11 +267,12 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_progress_8cs_source.html#l00095">95</a> of file <a class="el" href="_progress_8cs_source.html">Progress.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   96</span>        {</div>
-<div class="line"><span class="lineno">   97</span>            Builder builder = <span class="keyword">new</span> Builder(<span class="keyword">new</span> FileStream(System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span> + <span class="stringliteral">&quot;Glade/Progress.glade&quot;</span>, FileMode.Open));</div>
-<div class="line"><span class="lineno">   98</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> Progress(builder, builder.GetObject(<span class="stringliteral">&quot;progress&quot;</span>).Handle, title, status, state);</div>
-<div class="line"><span class="lineno">   99</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="_progress_8cs_source.html#l00103">103</a> of file <a class="el" href="_progress_8cs_source.html">Progress.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  104</span>        {</div>
+<div class="line"><span class="lineno">  105</span>            <span class="keyword">using </span>var gladeStream = <span class="keyword">new</span> FileStream(System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/&quot;</span> + <span class="stringliteral">&quot;Glade/Progress.glade&quot;</span>, FileMode.Open, FileAccess.Read, FileShare.Read);</div>
+<div class="line"><span class="lineno">  106</span>            Builder builder = <span class="keyword">new</span> Builder(gladeStream);</div>
+<div class="line"><span class="lineno">  107</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> Progress(builder, builder.GetObject(<span class="stringliteral">&quot;progress&quot;</span>).Handle, title, status, state);</div>
+<div class="line"><span class="lineno">  108</span>        }</div>
 </div><!-- fragment -->
 </div>
 </div>

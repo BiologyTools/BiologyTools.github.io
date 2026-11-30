@@ -68,7 +68,7 @@
   <td id="projectlogo"><img alt="Logo" src="bio.png"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">BioGTK
-   &#160;<span id="projectnumber">6.7.0</span>
+   &#160;<span id="projectnumber">6.8.2</span>
    </div>
    <div id="projectbrief">A .NET library &amp; program for annotating, editing various microscopy imaging formats using Bioformats supported images. Including whole slide, pyramidal, and series.</div>
   </td>
@@ -236,13 +236,13 @@ Properties</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_m_l_8cs_source.html#l00022">22</a> of file <a class="el" href="_m_l_8cs_source.html">ML.cs</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   23</span>            {</div>
-<div class="line"><span class="lineno">   24</span>                File = file;</div>
-<div class="line"><span class="lineno">   25</span>                Name = Path.GetFileNameWithoutExtension(file);</div>
-<div class="line"><span class="lineno">   26</span>                <span class="keywordtype">string</span> dir = System.IO.Path.GetDirectoryName(Environment.ProcessPath);</div>
-<div class="line"><span class="lineno">   27</span>                File = dir.Replace(<span class="stringliteral">&quot;\\&quot;</span>,<span class="stringliteral">&quot;/&quot;</span>) + <span class="stringliteral">&quot;/Models/&quot;</span> + file;</div>
+<div class="line"><span class="lineno">   24</span>                Name = Path.GetFileNameWithoutExtension(file);</div>
+<div class="line"><span class="lineno">   25</span>                File = System.IO.File.Exists(file)</div>
+<div class="line"><span class="lineno">   26</span>                    ? Path.GetFullPath(file)</div>
+<div class="line"><span class="lineno">   27</span>                    : Path.Combine(AppStorage.DirectoryPath, <span class="stringliteral">&quot;Models&quot;</span>, file);</div>
 <div class="line"><span class="lineno">   28</span>                <span class="keywordflow">if</span> (file.EndsWith(<span class="stringliteral">&quot;.onnx&quot;</span>))</div>
 <div class="line"><span class="lineno">   29</span>                {</div>
-<div class="line"><span class="lineno">   30</span>                    InferenceSession = <span class="keyword">new</span> InferenceSession(file);</div>
+<div class="line"><span class="lineno">   30</span>                    InferenceSession = <span class="keyword">new</span> InferenceSession(File);</div>
 <div class="line"><span class="lineno">   31</span>                    <span class="keywordflow">foreach</span> (var m <span class="keywordflow">in</span> InferenceSession.InputMetadata)</div>
 <div class="line"><span class="lineno">   32</span>                    {</div>
 <div class="line"><span class="lineno">   33</span>                        InputValueTypes.Add(m.Value);</div>
@@ -274,7 +274,7 @@ Properties</h2></td></tr>
 <div class="line"><span class="lineno">   59</span>                        Console.WriteLine(<span class="stringliteral">&quot;Failed to run pytorch model. Ensure that PyTorch is properly installed.&quot;</span>);</div>
 <div class="line"><span class="lineno">   60</span>                        Console.WriteLine(e.Message.ToString());</div>
 <div class="line"><span class="lineno">   61</span>                    }</div>
-<div class="line"><span class="lineno">   62</span>                    <span class="keywordtype">string</span> f = System.IO.Path.GetDirectoryName(System.Environment.ProcessPath) + <span class="stringliteral">&quot;/Models/&quot;</span> + Path.GetFileNameWithoutExtension(file) + <span class="stringliteral">&quot;.yaml&quot;</span>;</div>
+<div class="line"><span class="lineno">   62</span>                    <span class="keywordtype">string</span> f = Path.ChangeExtension(File, <span class="stringliteral">&quot;.yaml&quot;</span>);</div>
 <div class="line"><span class="lineno">   63</span>                    <span class="keywordflow">if</span> (!System.IO.File.Exists(f))</div>
 <div class="line"><span class="lineno">   64</span>                    {</div>
 <div class="line"><span class="lineno">   65</span>                        Gtk.MessageDialog md = <span class="keyword">new</span> Gtk.MessageDialog(App.tabsView, Gtk.DialogFlags.Modal, Gtk.MessageType.Error, Gtk.ButtonsType.Ok,<span class="stringliteral">&quot;No corresponding model Yaml metadata file for:&quot;</span> + Name);</div>

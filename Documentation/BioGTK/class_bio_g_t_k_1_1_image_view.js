@@ -8,6 +8,7 @@ var class_bio_g_t_k_1_1_image_view =
     [ "PasteSelection", "class_bio_g_t_k_1_1_image_view.html#a63edf5bc6ae134b71a84007bb77e697b", null ],
     [ "RefreshPyramidalTiles", "class_bio_g_t_k_1_1_image_view.html#ae6b0f2537defb2e2ef5c862c382a5f71", null ],
     [ "ReinitializeWellField", "class_bio_g_t_k_1_1_image_view.html#ac7d80237616b7e50b94afae9d3c04d51", null ],
+    [ "SetCoordinate", "class_bio_g_t_k_1_1_image_view.html#aefe4144ec90e1a709ca17261f423966c", null ],
     [ "SetupHandlers", "class_bio_g_t_k_1_1_image_view.html#a7f23ae70575c6824dba8fc7f9de4a601", null ],
     [ "ToScreenH", "class_bio_g_t_k_1_1_image_view.html#af33d3e83c1bb6d1367bcb25e49e09781", null ],
     [ "ToScreenRect", "class_bio_g_t_k_1_1_image_view.html#a3c0fc9bd9d67333fa4ec5a8b6a978094", null ],

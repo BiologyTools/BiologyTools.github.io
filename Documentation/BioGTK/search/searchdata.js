@@ -2,11 +2,11 @@ var indexSectionsWithContent =
 {
   0: "abcdefghilmnoprstuwy",
   1: "abcfghilmnoprstuy",
-  2: "b",
+  2: "be",
   3: "abcdefghilnoprstu",
   4: "l",
   5: "o",
-  6: "b"
+  6: "bdmt"
 };
 
 var indexSectionNames =

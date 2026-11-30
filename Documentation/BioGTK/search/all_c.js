@@ -11,5 +11,7 @@ var searchData=
   ['openomeimagesmenuclick_8',['openOMEImagesMenuClick',['../class_bio_g_t_k_1_1_tabs_view.html#a9734ffc8d9368c7215541cd89ac5d98c',1,'BioGTK::TabsView']]],
   ['openomeseriesmenuclick_9',['openOMESeriesMenuClick',['../class_bio_g_t_k_1_1_tabs_view.html#a5b116b7ffcc0e4edd9dbeac42a39a0c2',1,'BioGTK::TabsView']]],
   ['openseriesmenuclick_10',['openSeriesMenuClick',['../class_bio_g_t_k_1_1_tabs_view.html#a60ea4a33e938ad8ba9f9011c622a9940',1,'BioGTK::TabsView']]],
-  ['openurlbox_11',['OpenUrlBox',['../class_bio_g_t_k_1_1_open_url_box.html',1,'BioGTK']]]
+  ['openurlbox_11',['OpenUrlBox',['../class_bio_g_t_k_1_1_open_url_box.html',1,'BioGTK']]],
+  ['optional_20fiji_20or_20imagej_20installation_12',['Optional Fiji or ImageJ installation',['../index.html#optional-fiji-or-imagej-installation',1,'']]],
+  ['or_20imagej_20installation_13',['Optional Fiji or ImageJ installation',['../index.html#optional-fiji-or-imagej-installation',1,'']]]
 ];

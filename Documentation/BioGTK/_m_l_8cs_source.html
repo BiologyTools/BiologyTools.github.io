@@ -68,7 +68,7 @@
   <td id="projectlogo"><img alt="Logo" src="bio.png"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">BioGTK
-   &#160;<span id="projectnumber">6.7.0</span>
+   &#160;<span id="projectnumber">6.8.2</span>
    </div>
    <div id="projectbrief">A .NET library &amp; program for annotating, editing various microscopy imaging formats using Bioformats supported images. Including whole slide, pyramidal, and series.</div>
   </td>
@@ -157,7 +157,7 @@ $(function(){initNavTree('_m_l_8cs_source.html',''); initResizable(true); });
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">using </span>Bitmap = AForge.Bitmap;</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
 <div class="foldopen" id="foldopen00016" data-start="{" data-end="}">
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespace_bio_g_t_k.html">   16</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_bio_g_t_k_1_1_m_l.html">BioGTK.ML</a></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespace_bio_g_t_k_1_1_m_l.html">   16</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_bio_g_t_k_1_1_m_l.html">BioGTK.ML</a></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>{</div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class </span>ML</div>
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    {</div>
@@ -166,13 +166,13 @@ $(function(){initNavTree('_m_l_8cs_source.html',''); initResizable(true); });
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        {</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>            <span class="keyword">public</span> <a class="code hl_class" href="class_bio_g_t_k_1_1_m_l_1_1_m_l_1_1_model.html">Model</a>(<span class="keywordtype">string</span> file)</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>            {</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>                File = file;</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>                Name = Path.GetFileNameWithoutExtension(file);</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>                <span class="keywordtype">string</span> dir = System.IO.Path.GetDirectoryName(Environment.ProcessPath);</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>                File = dir.Replace(<span class="stringliteral">&quot;\\&quot;</span>,<span class="stringliteral">&quot;/&quot;</span>) + <span class="stringliteral">&quot;/Models/&quot;</span> + file;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>                Name = Path.GetFileNameWithoutExtension(file);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>                File = System.IO.File.Exists(file)</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>                    ? Path.GetFullPath(file)</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>                    : Path.Combine(AppStorage.DirectoryPath, <span class="stringliteral">&quot;Models&quot;</span>, file);</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>                <span class="keywordflow">if</span> (file.EndsWith(<span class="stringliteral">&quot;.onnx&quot;</span>))</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>                {</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>                    InferenceSession = <span class="keyword">new</span> InferenceSession(file);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>                    InferenceSession = <span class="keyword">new</span> InferenceSession(File);</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>                    <span class="keywordflow">foreach</span> (var m <span class="keywordflow">in</span> InferenceSession.InputMetadata)</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>                    {</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>                        InputValueTypes.Add(m.Value);</div>
@@ -204,7 +204,7 @@ $(function(){initNavTree('_m_l_8cs_source.html',''); initResizable(true); });
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>                        Console.WriteLine(<span class="stringliteral">&quot;Failed to run pytorch model. Ensure that PyTorch is properly installed.&quot;</span>);</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>                        Console.WriteLine(e.Message.ToString());</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>                    }</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>                    <span class="keywordtype">string</span> f = System.IO.Path.GetDirectoryName(System.Environment.ProcessPath) + <span class="stringliteral">&quot;/Models/&quot;</span> + Path.GetFileNameWithoutExtension(file) + <span class="stringliteral">&quot;.yaml&quot;</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>                    <span class="keywordtype">string</span> f = Path.ChangeExtension(File, <span class="stringliteral">&quot;.yaml&quot;</span>);</div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                    <span class="keywordflow">if</span> (!System.IO.File.Exists(f))</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>                    {</div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>                        Gtk.MessageDialog md = <span class="keyword">new</span> Gtk.MessageDialog(App.tabsView, Gtk.DialogFlags.Modal, Gtk.MessageType.Error, Gtk.ButtonsType.Ok,<span class="stringliteral">&quot;No corresponding model Yaml metadata file for:&quot;</span> + Name);</div>
@@ -663,7 +663,7 @@ $(function(){initNavTree('_m_l_8cs_source.html',''); initResizable(true); });
 <div class="line"><a id="l00517" name="l00517"></a><span class="lineno">  517</span>            }</div>
 <div class="line"><a id="l00518" name="l00518"></a><span class="lineno">  518</span>            <span class="keywordflow">if</span> (!loaded)</div>
 <div class="line"><a id="l00519" name="l00519"></a><span class="lineno">  519</span>                Load(modelsName);</div>
-<div class="line"><a id="l00520" name="l00520"></a><span class="lineno">  520</span>            <span class="keywordtype">string</span> st = System.IO.Path.GetDirectoryName(Environment.ProcessPath) + <span class="stringliteral">&quot;/Models/&quot;</span> + modelsName;</div>
+<div class="line"><a id="l00520" name="l00520"></a><span class="lineno">  520</span>            <span class="keywordtype">string</span> st = Path.Combine(AppStorage.DirectoryPath, <span class="stringliteral">&quot;Models&quot;</span>, modelsName);</div>
 <div class="line"><a id="l00521" name="l00521"></a><span class="lineno">  521</span>            <span class="keywordflow">foreach</span> (var m <span class="keywordflow">in</span> Models)</div>
 <div class="line"><a id="l00522" name="l00522"></a><span class="lineno">  522</span>            {</div>
 <div class="line"><a id="l00523" name="l00523"></a><span class="lineno">  523</span>                <span class="keywordflow">if</span> (m.Name == Path.GetFileNameWithoutExtension(modelsName))</div>
@@ -692,8 +692,8 @@ $(function(){initNavTree('_m_l_8cs_source.html',''); initResizable(true); });
 <div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span>       </div>
 <div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>        <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> Initialize()</div>
 <div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>        {</div>
-<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>            <span class="keywordtype">string</span> st = System.IO.Path.GetDirectoryName(Environment.ProcessPath);</div>
-<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>            <span class="keywordflow">foreach</span> (<span class="keywordtype">string</span> f <span class="keywordflow">in</span> Directory.GetFiles(st + <span class="stringliteral">&quot;/Models&quot;</span>))</div>
+<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>            <span class="keywordtype">string</span> models = Path.Combine(AppStorage.DirectoryPath, <span class="stringliteral">&quot;Models&quot;</span>);</div>
+<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>            <span class="keywordflow">foreach</span> (<span class="keywordtype">string</span> f <span class="keywordflow">in</span> Directory.GetFiles(models))</div>
 <div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>            {</div>
 <div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>                <span class="keywordflow">if</span> (f.EndsWith(<span class="stringliteral">&quot;.onnx&quot;</span>) || f.EndsWith(<span class="stringliteral">&quot;.pt&quot;</span>))</div>
 <div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>                {</div>
