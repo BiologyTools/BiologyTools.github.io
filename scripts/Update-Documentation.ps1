@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [ValidateSet('All', 'BioLib', 'BioCore', 'BioImager', 'BioGTK', 'IKVM11', 'ZarrNET')]
+    [ValidateSet('All', 'BioLib', 'BioCore', 'BioImager', 'BioGTK', 'IKVM11', 'IKVM17', 'ZarrNET')]
     [string[]]$Project = @('All')
 )
 
@@ -64,6 +64,12 @@ $projects = @{
         Readme = Join-Path $repositoryRoot 'ikvm\README.md'
         Doxyfiles = @($legacyThemeDoxyfile, (Join-Path $repositoryRoot 'ikvm\Doxyfile'))
         WorkingDirectory = Join-Path $repositoryRoot 'ikvm'
+    }
+    IKVM17 = @{
+        Root = Join-Path $repositoryRoot 'IKVM17'
+        Readme = Join-Path $repositoryRoot 'IKVM17\README.md'
+        Doxyfiles = @($legacyThemeDoxyfile, (Join-Path $repositoryRoot 'IKVM17\Doxyfile'))
+        WorkingDirectory = Join-Path $repositoryRoot 'IKVM17'
     }
     ZarrNET = @{
         Root = Join-Path $repositoryRoot 'ZarrNET'
@@ -129,7 +135,7 @@ function New-Doxyfile {
     ) -join [Environment]::NewLine
 }
 
-$requestedProjects = if ($Project -contains 'All') { @('BioLib', 'BioCore', 'BioImager', 'BioGTK', 'IKVM11', 'ZarrNET') } else { $Project }
+$requestedProjects = if ($Project -contains 'All') { @('BioLib', 'BioCore', 'BioImager', 'BioGTK', 'IKVM11', 'IKVM17', 'ZarrNET') } else { $Project }
 
 foreach ($projectName in $requestedProjects) {
     $definition = $projects[$projectName]
