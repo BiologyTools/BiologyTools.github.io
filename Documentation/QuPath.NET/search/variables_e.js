@@ -1,0 +1,16 @@
+var searchData=
+[
+  ['object_5fimport_0',['OBJECT_IMPORT',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html#a9cf17322f256915d2108f04c7ca62b82',1,'qupath::lib::gui::Menus::FileMenuManager']]],
+  ['od_1',['OD',['../enumqupath_1_1lib_1_1algorithms_1_1IntensityFeaturesPlugin_1_1FeatureColorTransformEnum.html#abf84c7b44840cfc5e0ea91542210b188',1,'qupath::lib::algorithms::IntensityFeaturesPlugin::FeatureColorTransformEnum']]],
+  ['od_5fnormalized_2',['OD_Normalized',['../enumqupath_1_1lib_1_1color_1_1ColorTransformer_1_1ColorTransformMethod.html#a7f82d0567ac42a3ae3f3f7b8def4ad46',1,'qupath::lib::color::ColorTransformer::ColorTransformMethod']]],
+  ['off_3',['OFF',['../enumqupath_1_1lib_1_1gui_1_1logging_1_1LogManager_1_1LogLevel.html#a452fc60c8c0a555b230ef5ebdca21601',1,'qupath::lib::gui::logging::LogManager::LogLevel']]],
+  ['open_5fimage_4',['OPEN_IMAGE',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html#a65a91cdd5c0adec7980a98e7b5e6d03f',1,'qupath::lib::gui::Menus::FileMenuManager']]],
+  ['open_5fimage_5for_5furl_5',['OPEN_IMAGE_OR_URL',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html#a148c3a4952ccfac2f1552e954ac73693',1,'qupath::lib::gui::Menus::FileMenuManager']]],
+  ['opening_6',['OPENING',['../enumqupath_1_1process_1_1gui_1_1commands_1_1SimpleThresholdCommand_1_1Prefilter.html#ade7afe509c69e88c18f7aa266151a253',1,'qupath::process::gui::commands::SimpleThresholdCommand::Prefilter']]],
+  ['optical_5fdensity_5fsum_7',['Optical_density_sum',['../enumqupath_1_1lib_1_1color_1_1ColorTransformer_1_1ColorTransformMethod.html#a0b7eaae5718f280a7049835d7d62eb57',1,'qupath::lib::color::ColorTransformer::ColorTransformMethod']]],
+  ['original_8',['Original',['../enumqupath_1_1lib_1_1color_1_1ColorTransformer_1_1ColorTransformMethod.html#a33869e36b36a4497c6e83e37898394c3',1,'qupath::lib::color::ColorTransformer::ColorTransformMethod']]],
+  ['other_9',['OTHER',['../enumqupath_1_1lib_1_1images_1_1ImageData_1_1ImageType.html#a87445488cf2bd81d5d9b467c5b8b8beb',1,'qupath.lib.images.ImageData.ImageType.OTHER'],['../classqupath_1_1lib_1_1objects_1_1classes_1_1PathClass_1_1StandardPathClasses.html#a55a136247f79c8ca1829944fc6a80312',1,'qupath.lib.objects.classes.PathClass.StandardPathClasses.OTHER'],['../enumqupath_1_1lib_1_1objects_1_1classes_1_1PathClassFactory_1_1StandardPathClasses.html#a95e7d05e5ec25b23fd13b21f7589e22f',1,'qupath.lib.objects.classes.PathClassFactory.StandardPathClasses.OTHER'],['../classqupath_1_1lib_1_1scripting_1_1QP.html#a86088158b79c724f17cace5bfc4c626f',1,'qupath.lib.scripting.QP.OTHER']]],
+  ['other_5fstructure_5fchange_10',['OTHER_STRUCTURE_CHANGE',['../enumqupath_1_1lib_1_1objects_1_1hierarchy_1_1events_1_1PathObjectHierarchyEvent_1_1HierarchyEventType.html#af0fbb046cba9fe298852f9e2fb927789',1,'qupath::lib::objects::hierarchy::events::PathObjectHierarchyEvent::HierarchyEventType']]],
+  ['overlay_5fonly_11',['OVERLAY_ONLY',['../enumqupath_1_1lib_1_1gui_1_1tma_1_1TMASummaryViewer_1_1ImageAvailability.html#ad820d8a26780a83499eb54a3d9c96543',1,'qupath::lib::gui::tma::TMASummaryViewer::ImageAvailability']]],
+  ['overview_12',['OVERVIEW',['../enumqupath_1_1lib_1_1gui_1_1tools_1_1IconFactory_1_1PathIcons.html#ad5a3cfdeb4568152ad046d05f25ff78d',1,'qupath::lib::gui::tools::IconFactory::PathIcons']]]
+];

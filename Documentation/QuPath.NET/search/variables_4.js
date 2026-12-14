@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['east_0',['EAST',['../enumqupath_1_1opencv_1_1tools_1_1Thinning_1_1Direction.html#a758c4ae5421954880e6ce5f3773e6c3c',1,'qupath::opencv::tools::Thinning::Direction']]],
+  ['ellipse_1',['ELLIPSE',['../enumqupath_1_1lib_1_1gui_1_1commands_1_1SpecifyAnnotationCommand_1_1ROI__TYPE.html#a0b70172d2627d8315571fd0dafb7d0da',1,'qupath.lib.gui.commands.SpecifyAnnotationCommand.ROI_TYPE.ELLIPSE'],['../classqupath_1_1lib_1_1gui_1_1viewer_1_1tools_1_1PathTools.html#a079d392cc1396ebd77a8283ae1e622d5',1,'qupath.lib.gui.viewer.tools.PathTools.ELLIPSE']]],
+  ['ellipse_5ftool_2',['ELLIPSE_TOOL',['../classqupath_1_1lib_1_1gui_1_1QuPathGUI_1_1DefaultActions.html#ab5fbca4f999401d89395f8d3dad2b292',1,'qupath.lib.gui.QuPathGUI.DefaultActions.ELLIPSE_TOOL'],['../enumqupath_1_1lib_1_1gui_1_1tools_1_1IconFactory_1_1PathIcons.html#a1e4eeb196ba436a33a8dc50a8d476bc1',1,'qupath.lib.gui.tools.IconFactory.PathIcons.ELLIPSE_TOOL']]],
+  ['embed_3',['EMBED',['../enumqupath_1_1lib_1_1extension_1_1svg_1_1SvgTools_1_1SvgBuilder_1_1ImageIncludeType.html#afb01f8b2e2dabd04c2011ea9166939c3',1,'qupath::lib::extension::svg::SvgTools::SvgBuilder::ImageIncludeType']]],
+  ['eosin_4',['EOSIN',['../classqupath_1_1lib_1_1color_1_1ColorDeconvolutionStains.html#af113e1568b58c48f6ff04376555447b5',1,'qupath.lib.color.ColorDeconvolutionStains.EOSIN'],['../enumqupath_1_1lib_1_1color_1_1StainVector_1_1DefaultStains.html#acf852aa1694c08abb7524e119eabf2e2',1,'qupath.lib.color.StainVector.DefaultStains.EOSIN']]],
+  ['eosin_5fh_5fe_5',['Eosin_H_E',['../enumqupath_1_1lib_1_1color_1_1ColorTransformer_1_1ColorTransformMethod.html#ac1cdfaf05b7cc8943fd6cf684845b2a7',1,'qupath::lib::color::ColorTransformer::ColorTransformMethod']]],
+  ['eosin_5fh_5fe_5f8_5fbit_6',['Eosin_H_E_8_bit',['../enumqupath_1_1lib_1_1color_1_1ColorTransformer_1_1ColorTransformMethod.html#af6c718b2b5637796c8de0718e6aa45c0',1,'qupath::lib::color::ColorTransformer::ColorTransformMethod']]],
+  ['erosion_7',['EROSION',['../enumqupath_1_1process_1_1gui_1_1commands_1_1SimpleThresholdCommand_1_1Prefilter.html#a51ccee44344fd0f93a7c7558ffbe068b',1,'qupath::process::gui::commands::SimpleThresholdCommand::Prefilter']]],
+  ['error_8',['ERROR',['../enumqupath_1_1lib_1_1gui_1_1logging_1_1LogManager_1_1LogLevel.html#af96941c11c5d05ded369fbc7f76ad739',1,'qupath::lib::gui::logging::LogManager::LogLevel']]],
+  ['everywhere_9',['EVERYWHERE',['../enumqupath_1_1lib_1_1gui_1_1viewer_1_1RegionFilter_1_1StandardRegionFilters.html#a6a2f99db55b45463b8e3cb7ff69ab661',1,'qupath::lib::gui::viewer::RegionFilter::StandardRegionFilters']]],
+  ['exclude_5fmeasurements_10',['EXCLUDE_MEASUREMENTS',['../enumqupath_1_1lib_1_1io_1_1PathIO_1_1GeoJsonExportOptions.html#a5d069f2cb9d4261ef79ac0acdbcef793',1,'qupath::lib::io::PathIO::GeoJsonExportOptions']]],
+  ['exists_11',['EXISTS',['../enumqupath_1_1lib_1_1io_1_1UriUpdater_1_1UriStatus.html#af66d5afb817c1798b3a527b0fe393940',1,'qupath::lib::io::UriUpdater::UriStatus']]],
+  ['expand_5fannotations_12',['EXPAND_ANNOTATIONS',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1ObjectsMenuManager.html#a9699405fcd190a3f36efbf88b24b0895',1,'qupath::lib::gui::Menus::ObjectsMenuManager']]],
+  ['export_13',['EXPORT',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1MeasureMenuManager.html#a7dcdf089564de2b8b96e11456a5c9cb8',1,'qupath::lib::gui::Menus::MeasureMenuManager']]],
+  ['export_5fgeojson_14',['EXPORT_GEOJSON',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html#a4f72b898189ea5cec78c8f1d9affa014',1,'qupath::lib::gui::Menus::FileMenuManager']]],
+  ['export_5fimage_5flist_15',['EXPORT_IMAGE_LIST',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html#aa3a8b2063e1f497988db58481ef319d6',1,'qupath::lib::gui::Menus::FileMenuManager']]],
+  ['export_5foriginal_16',['EXPORT_ORIGINAL',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html#adb0b1e5609e3eb45ee7e68bc2b6bb3ba',1,'qupath::lib::gui::Menus::FileMenuManager']]],
+  ['export_5frendered_17',['EXPORT_RENDERED',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html#a6690ec7ff173367f6fe0cdf5d39d2222',1,'qupath::lib::gui::Menus::FileMenuManager']]],
+  ['extensions_18',['EXTENSIONS',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1ExtensionsMenuManager.html#ad615b050815da711eb3a537ec06f5a67',1,'qupath::lib::gui::Menus::ExtensionsMenuManager']]],
+  ['extensions_5fonly_19',['EXTENSIONS_ONLY',['../enumqupath_1_1lib_1_1gui_1_1prefs_1_1PathPrefs_1_1AutoUpdateType.html#a5ae37a30c94c2caf8408ff11d3e8a2a4',1,'qupath::lib::gui::prefs::PathPrefs::AutoUpdateType']]],
+  ['extract_5fregion_20',['EXTRACT_REGION',['../enumqupath_1_1lib_1_1gui_1_1tools_1_1IconFactory_1_1PathIcons.html#a05d4cbd67ddd999083daf1e0810d8e78',1,'qupath::lib::gui::tools::IconFactory::PathIcons']]]
+];

@@ -1,0 +1,5 @@
+var interfacequpath_1_1lib_1_1gui_1_1scripting_1_1languages_1_1DefaultScriptLanguage_1_1ImportStatementGenerator =
+[
+    [ "getImportStatments", "interfacequpath_1_1lib_1_1gui_1_1scripting_1_1languages_1_1DefaultScriptLanguage_1_1ImportStatementGenerator.html#a1dffd2aada3b227054708946a144c67e", null ],
+    [ "getStaticImportStatments", "interfacequpath_1_1lib_1_1gui_1_1scripting_1_1languages_1_1DefaultScriptLanguage_1_1ImportStatementGenerator.html#a5b6f0da4ec7d563e6d677130b540019f", null ]
+];

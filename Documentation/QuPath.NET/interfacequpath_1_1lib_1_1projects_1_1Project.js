@@ -1,0 +1,28 @@
+var interfacequpath_1_1lib_1_1projects_1_1Project =
+[
+    [ "addDuplicate", "interfacequpath_1_1lib_1_1projects_1_1Project.html#ac28b56793f19969e676cac28de22f2a1", null ],
+    [ "addImage", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a1e5544daf6f0a9898be125e28761b0a5", null ],
+    [ "createSubProject", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a812ae06853c90a5b601dc5113ebc81d0", null ],
+    [ "getCreationTimestamp", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a4525953997d5e5af22a1353277451462", null ],
+    [ "getEntry", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a4bf31b50ffc14d0ca1c3a774988f89a3", null ],
+    [ "getImageList", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a1e4755ca5ef0b6a521517656a23c6294", null ],
+    [ "getMaskImageNames", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a4534f6800b5675856a550ba7895171af", null ],
+    [ "getModificationTimestamp", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a8532964820cc86ceaca7948ae155747b", null ],
+    [ "getName", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a675273bf8deac88f44f4fde33fa79be9", null ],
+    [ "getNameFromURI", "interfacequpath_1_1lib_1_1projects_1_1Project.html#ac42ac651f7906f423a60154fafb2443b", null ],
+    [ "getObjectClassifiers", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a4abc31f4eb3204a11d3cdb56e94a1c7d", null ],
+    [ "getPath", "interfacequpath_1_1lib_1_1projects_1_1Project.html#aa8b3df5a365bc96d5361e436e2688e7e", null ],
+    [ "getPathClasses", "interfacequpath_1_1lib_1_1projects_1_1Project.html#aba21be8f9ce4c8d70be4085d72e80d19", null ],
+    [ "getPixelClassifiers", "interfacequpath_1_1lib_1_1projects_1_1Project.html#aca72ba06651f38fd37f91dca5f37f86b", null ],
+    [ "getPreviousURI", "interfacequpath_1_1lib_1_1projects_1_1Project.html#ad771f8fbfe496bd5296bef30e6f474e5", null ],
+    [ "getResources", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a259d1e274c2f7cedb53758723a2af4c6", null ],
+    [ "getScripts", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a7cb4a2bc3c68ffc076b7257226e6ea73", null ],
+    [ "getURI", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a6bab6a51bec5e077a6b3c869c12bc616", null ],
+    [ "getVersion", "interfacequpath_1_1lib_1_1projects_1_1Project.html#ac37277375432d07b73fb6016fc0f8f3e", null ],
+    [ "isEmpty", "interfacequpath_1_1lib_1_1projects_1_1Project.html#afd4244bcf78db337eafffd6bee4f606e", null ],
+    [ "removeAllImages", "interfacequpath_1_1lib_1_1projects_1_1Project.html#ab9e408010c920c02d9af1c315a92035b", null ],
+    [ "removeImage", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a1e3848b5484882603f1259876e1542cb", null ],
+    [ "setMaskImageNames", "interfacequpath_1_1lib_1_1projects_1_1Project.html#aa4256cb92edcae20b6953f2bb781e350", null ],
+    [ "setPathClasses", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a842e36011e8e04329b3712466f335ade", null ],
+    [ "syncChanges", "interfacequpath_1_1lib_1_1projects_1_1Project.html#a822cf614550c7262805af7aa7c71a667", null ]
+];

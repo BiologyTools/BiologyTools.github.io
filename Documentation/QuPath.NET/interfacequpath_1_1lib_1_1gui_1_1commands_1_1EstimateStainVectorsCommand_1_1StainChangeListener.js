@@ -1,0 +1,4 @@
+var interfacequpath_1_1lib_1_1gui_1_1commands_1_1EstimateStainVectorsCommand_1_1StainChangeListener =
+[
+    [ "stainChanged", "interfacequpath_1_1lib_1_1gui_1_1commands_1_1EstimateStainVectorsCommand_1_1StainChangeListener.html#aa38a6e8dc02b1f2cadb01fa925705081", null ]
+];

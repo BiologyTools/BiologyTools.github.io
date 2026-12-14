@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['feature_0',['FEATURE',['../enumqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1ChannelType.html#a54afd3467fab693a8593b3ac48598bcc',1,'qupath::lib::images::servers::ImageServerMetadata::ChannelType']]],
+  ['feature_5fcollection_1',['FEATURE_COLLECTION',['../enumqupath_1_1lib_1_1io_1_1PathIO_1_1GeoJsonExportOptions.html#a275e4af471245d6e94077196548ef135',1,'qupath::lib::io::PathIO::GeoJsonExportOptions']]],
+  ['file_5fpath_2',['FILE_PATH',['../classqupath_1_1lib_1_1scripting_1_1ScriptAttributes.html#a7e6595a6f93ea1377953f4218881e787',1,'qupath::lib::scripting::ScriptAttributes']]],
+  ['fill_5fannotations_3',['FILL_ANNOTATIONS',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1ViewMenuManager.html#aa57422d0313d1940304e38f734f1efd3',1,'qupath.lib.gui.Menus.ViewMenuManager.FILL_ANNOTATIONS'],['../classqupath_1_1lib_1_1gui_1_1QuPathGUI_1_1DefaultActions.html#ab0d47b5073bf04337270b32582dea761',1,'qupath.lib.gui.QuPathGUI.DefaultActions.FILL_ANNOTATIONS']]],
+  ['fill_5fdetections_4',['FILL_DETECTIONS',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1ViewMenuManager.html#a0420dbb2f6b4ed9c6d67afcef140767a',1,'qupath.lib.gui.Menus.ViewMenuManager.FILL_DETECTIONS'],['../classqupath_1_1lib_1_1gui_1_1QuPathGUI_1_1DefaultActions.html#af5dbbdb4721ce22de7e2024021c1f765',1,'qupath.lib.gui.QuPathGUI.DefaultActions.FILL_DETECTIONS']]],
+  ['fill_5fholes_5',['FILL_HOLES',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1ObjectsMenuManager.html#a5517b0eee272ad0f1b3b53f4598c13b7',1,'qupath::lib::gui::Menus::ObjectsMenuManager']]],
+  ['filtered_6',['FILTERED',['../enumqupath_1_1process_1_1gui_1_1commands_1_1ObjectClassifierCommand_1_1ObjectClassifierPane_1_1TrainingFeatures.html#a0a146b8e39ad26d2b13e343676ef8b59',1,'qupath::process::gui::commands::ObjectClassifierCommand::ObjectClassifierPane::TrainingFeatures']]],
+  ['findaction_7',['findAction',['../classqupath_1_1lib_1_1gui_1_1scripting_1_1DefaultScriptEditor.html#a3539cf9fe42d42e184751f34b862215e',1,'qupath::lib::gui::scripting::DefaultScriptEditor']]],
+  ['flat_8',['FLAT',['../enumqupath_1_1lib_1_1plugins_1_1objects_1_1DilateAnnotationPlugin_1_1LineCap.html#af7d5986e40cd4e5db1b818b8230f773f',1,'qupath::lib::plugins::objects::DilateAnnotationPlugin::LineCap']]],
+  ['float_9',['FLOAT',['../enumqupath_1_1lib_1_1measurements_1_1MeasurementList_1_1MeasurementListType.html#a619d77e107607d8fde6abd46b5392d19',1,'qupath::lib::measurements::MeasurementList::MeasurementListType']]],
+  ['float32_10',['FLOAT32',['../enumqupath_1_1lib_1_1images_1_1servers_1_1PixelType.html#a4e67afced8dbade1220290e4945f21f4',1,'qupath::lib::images::servers::PixelType']]],
+  ['float64_11',['FLOAT64',['../enumqupath_1_1lib_1_1images_1_1servers_1_1PixelType.html#af7c72e62293202f12a03efe38fbf3ff8',1,'qupath::lib::images::servers::PixelType']]],
+  ['floating_5fpoint_12',['FLOATING_POINT',['../enumqupath_1_1lib_1_1images_1_1servers_1_1PixelType_1_1PixelValueType.html#a5e04d7cd751bc0f576c1fca3a7b23a72',1,'qupath::lib::images::servers::PixelType::PixelValueType']]],
+  ['fluorescence_13',['FLUORESCENCE',['../enumqupath_1_1lib_1_1images_1_1ImageData_1_1ImageType.html#a85995880dc02cf3871d2f70a5cbfed68',1,'qupath.lib.images.ImageData.ImageType.FLUORESCENCE'],['../classqupath_1_1lib_1_1scripting_1_1QP.html#ae3086f724ab99e8c819ca7f1cbde77f7',1,'qupath.lib.scripting.QP.FLUORESCENCE']]],
+  ['forum_14',['FORUM',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1HelpMenuManager.html#a8bcf0afa32fce5dbe5e07b2c67131878',1,'qupath::lib::gui::Menus::HelpMenuManager']]],
+  ['framework_5fmxnet_15',['FRAMEWORK_MXNET',['../classqupath_1_1opencv_1_1dnn_1_1DnnModelParams.html#a2a4d44072cb3a8f4b513c09f269f8e83',1,'qupath::opencv::dnn::DnnModelParams']]],
+  ['framework_5fonnx_5fruntime_16',['FRAMEWORK_ONNX_RUNTIME',['../classqupath_1_1opencv_1_1dnn_1_1DnnModelParams.html#a817fb152cb7c949d52b0d7363958f3ef',1,'qupath::opencv::dnn::DnnModelParams']]],
+  ['framework_5fopencv_5fdnn_17',['FRAMEWORK_OPENCV_DNN',['../classqupath_1_1opencv_1_1dnn_1_1DnnModelParams.html#a43f4ef80e0dc076cde95fc4f453cdcdf',1,'qupath::opencv::dnn::DnnModelParams']]],
+  ['framework_5fpytorch_18',['FRAMEWORK_PYTORCH',['../classqupath_1_1opencv_1_1dnn_1_1DnnModelParams.html#a3c44b86aa1a6243f8a01f0aa9e4a4966',1,'qupath::opencv::dnn::DnnModelParams']]],
+  ['framework_5ftensorflow_19',['FRAMEWORK_TENSORFLOW',['../classqupath_1_1opencv_1_1dnn_1_1DnnModelParams.html#a9d08cb76c4a67d56a593e0ae112a22c6',1,'qupath::opencv::dnn::DnnModelParams']]],
+  ['framework_5ftf_5flite_20',['FRAMEWORK_TF_LITE',['../classqupath_1_1opencv_1_1dnn_1_1DnnModelParams.html#aee49ef88277dc8e9a4e13340640a2e44',1,'qupath::opencv::dnn::DnnModelParams']]],
+  ['full_5fimage_21',['FULL_IMAGE',['../enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1PixelClassifierUI_1_1SelectionChoice.html#a7a8921dcdddfe3931733b43b5b50f6d7',1,'qupath::process::gui::commands::ml::PixelClassifierUI::SelectionChoice']]],
+  ['full_5fscreenshot_22',['FULL_SCREENSHOT',['../enumqupath_1_1lib_1_1gui_1_1tools_1_1GuiTools_1_1SnapshotType.html#a88fbaa9c02647e7887e8f80150cf4aed',1,'qupath::lib::gui::tools::GuiTools::SnapshotType']]]
+];

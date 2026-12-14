@@ -1,0 +1,4 @@
+var classqupath_1_1lib_1_1classifiers_1_1object_1_1ObjectClassifiers_1_1ObjectClassifierTypeAdapterFactory =
+[
+    [ "registerSubtype", "classqupath_1_1lib_1_1classifiers_1_1object_1_1ObjectClassifiers_1_1ObjectClassifierTypeAdapterFactory.html#a0693cc17fc56d50280b73cd70605d182", null ]
+];

@@ -1,0 +1,26 @@
+var classqupath_1_1lib_1_1roi_1_1GeometryTools =
+[
+    [ "GeometryConverter", "classqupath_1_1lib_1_1roi_1_1GeometryTools_1_1GeometryConverter.html", "classqupath_1_1lib_1_1roi_1_1GeometryTools_1_1GeometryConverter" ],
+    [ "attemptOperation", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a80fe9572064be5552d3fbccba121debc", null ],
+    [ "constrainToBounds", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#abb52147990253d65bca3f07e7fde0411", null ],
+    [ "convertTransform", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a56e6deb5b615839f07ca6d7e61a28d03", null ],
+    [ "convertTransform", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#ad9e1232d6b631511c471bbdb947fac3b", null ],
+    [ "createRectangle", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a10ea94298275d2ba19c3d64a99d1fc44", null ],
+    [ "ensurePolygonal", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a666b0f69e05324c0c3c30bcc0031f2c8", null ],
+    [ "envelopToRegion", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a167363d2b625d82212d612e63da0c6be", null ],
+    [ "fillHoles", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a42f65728ba859ea0fe32e28436f4e273", null ],
+    [ "geometryToROI", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a664351ab8233c2e607b85dbb1aed939f", null ],
+    [ "geometryToShape", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a719e02f1f3c692212b3aadca2ae7b106", null ],
+    [ "getDefaultFactory", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#ad52caae51fb9db475611970360677727", null ],
+    [ "homogenizeGeometryCollection", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a6a86bc2f63585f7e7da00a30b9bb4203", null ],
+    [ "parseTransformMatrix", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#ae042f4c6b6f2a1f4ae9736a91911134d", null ],
+    [ "refineAreas", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a82b38da00994f39bb018a13798a940a3", null ],
+    [ "regionToGeometry", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#ab78544be83b1f561c551fa593cf8a5ff", null ],
+    [ "removeFragments", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a3808c7d85e01554c5933f7a7705c211b", null ],
+    [ "removeInteriorRings", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a1cb15e98e16fb966d8aa0f2cf43f142a", null ],
+    [ "roiToGeometry", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#aaf60847cee747e64b6a28e2ea997158e", null ],
+    [ "roundCoordinates", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a1477d29afdc4986a93ba02068566fc3b", null ],
+    [ "shapeToGeometry", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a2aca5430e226db5c1e893f0e8bc7c879", null ],
+    [ "tryToFixPolygon", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#aafbe22f829c3e937da1184fcff72c9af", null ],
+    [ "union", "classqupath_1_1lib_1_1roi_1_1GeometryTools.html#a22e301f026ec1ed0df3aff1edd047aea", null ]
+];

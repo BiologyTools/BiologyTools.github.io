@@ -1,0 +1,25 @@
+var namespacequpath_1_1lib_1_1objects =
+[
+    [ "classes", "namespacequpath_1_1lib_1_1objects_1_1classes.html", "namespacequpath_1_1lib_1_1objects_1_1classes" ],
+    [ "hierarchy", "namespacequpath_1_1lib_1_1objects_1_1hierarchy.html", "namespacequpath_1_1lib_1_1objects_1_1hierarchy" ],
+    [ "CellTools", "classqupath_1_1lib_1_1objects_1_1CellTools.html", "classqupath_1_1lib_1_1objects_1_1CellTools" ],
+    [ "DefaultPathObjectComparator", "classqupath_1_1lib_1_1objects_1_1DefaultPathObjectComparator.html", "classqupath_1_1lib_1_1objects_1_1DefaultPathObjectComparator" ],
+    [ "DefaultPathObjectConnectionGroup", "classqupath_1_1lib_1_1objects_1_1DefaultPathObjectConnectionGroup.html", "classqupath_1_1lib_1_1objects_1_1DefaultPathObjectConnectionGroup" ],
+    [ "MetadataStore", "interfacequpath_1_1lib_1_1objects_1_1MetadataStore.html", "interfacequpath_1_1lib_1_1objects_1_1MetadataStore" ],
+    [ "PathAnnotationObject", "classqupath_1_1lib_1_1objects_1_1PathAnnotationObject.html", "classqupath_1_1lib_1_1objects_1_1PathAnnotationObject" ],
+    [ "PathCellObject", "classqupath_1_1lib_1_1objects_1_1PathCellObject.html", "classqupath_1_1lib_1_1objects_1_1PathCellObject" ],
+    [ "PathDetectionObject", "classqupath_1_1lib_1_1objects_1_1PathDetectionObject.html", "classqupath_1_1lib_1_1objects_1_1PathDetectionObject" ],
+    [ "PathObject", "classqupath_1_1lib_1_1objects_1_1PathObject.html", "classqupath_1_1lib_1_1objects_1_1PathObject" ],
+    [ "PathObjectConnectionGroup", "interfacequpath_1_1lib_1_1objects_1_1PathObjectConnectionGroup.html", "interfacequpath_1_1lib_1_1objects_1_1PathObjectConnectionGroup" ],
+    [ "PathObjectConnections", "classqupath_1_1lib_1_1objects_1_1PathObjectConnections.html", "classqupath_1_1lib_1_1objects_1_1PathObjectConnections" ],
+    [ "PathObjectFilter", "enumqupath_1_1lib_1_1objects_1_1PathObjectFilter.html", "enumqupath_1_1lib_1_1objects_1_1PathObjectFilter" ],
+    [ "PathObjectPredicates", "classqupath_1_1lib_1_1objects_1_1PathObjectPredicates.html", "classqupath_1_1lib_1_1objects_1_1PathObjectPredicates" ],
+    [ "PathObjectReader", "interfacequpath_1_1lib_1_1objects_1_1PathObjectReader.html", "interfacequpath_1_1lib_1_1objects_1_1PathObjectReader" ],
+    [ "PathObjects", "classqupath_1_1lib_1_1objects_1_1PathObjects.html", "classqupath_1_1lib_1_1objects_1_1PathObjects" ],
+    [ "PathObjectTools", "classqupath_1_1lib_1_1objects_1_1PathObjectTools.html", "classqupath_1_1lib_1_1objects_1_1PathObjectTools" ],
+    [ "PathROIObject", "classqupath_1_1lib_1_1objects_1_1PathROIObject.html", "classqupath_1_1lib_1_1objects_1_1PathROIObject" ],
+    [ "PathRootObject", "classqupath_1_1lib_1_1objects_1_1PathRootObject.html", "classqupath_1_1lib_1_1objects_1_1PathRootObject" ],
+    [ "PathTileObject", "classqupath_1_1lib_1_1objects_1_1PathTileObject.html", "classqupath_1_1lib_1_1objects_1_1PathTileObject" ],
+    [ "TemporaryObject", "interfacequpath_1_1lib_1_1objects_1_1TemporaryObject.html", null ],
+    [ "TMACoreObject", "classqupath_1_1lib_1_1objects_1_1TMACoreObject.html", "classqupath_1_1lib_1_1objects_1_1TMACoreObject" ]
+];

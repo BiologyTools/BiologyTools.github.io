@@ -1,0 +1,4 @@
+var interfacequpath_1_1lib_1_1objects_1_1hierarchy_1_1events_1_1PathObjectSelectionListener =
+[
+    [ "selectedPathObjectChanged", "interfacequpath_1_1lib_1_1objects_1_1hierarchy_1_1events_1_1PathObjectSelectionListener.html#a57193a3bcd6a68afe2f06dc3dced8591", null ]
+];

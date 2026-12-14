@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['j2k_0',['J2K',['../enumqupath_1_1lib_1_1images_1_1writers_1_1ome_1_1OMEPyramidWriter_1_1CompressionType.html#acc92fb6f153b9224517b5cabb20e0232',1,'qupath::lib::images::writers::ome::OMEPyramidWriter::CompressionType']]],
+  ['j2k_5flossy_1',['J2K_LOSSY',['../enumqupath_1_1lib_1_1images_1_1writers_1_1ome_1_1OMEPyramidWriter_1_1CompressionType.html#ae9065d7502172cf4d6f85b56f85071b2',1,'qupath::lib::images::writers::ome::OMEPyramidWriter::CompressionType']]],
+  ['java_2',['JAVA',['../classqupath_1_1lib_1_1gui_1_1scripting_1_1richtextfx_1_1stylers_1_1ScriptStylerProvider.html#a19199379fded29f66e1517dd13c66a51',1,'qupath::lib::gui::scripting::richtextfx::stylers::ScriptStylerProvider']]],
+  ['java_5fimporter_3',['JAVA_IMPORTER',['../classqupath_1_1lib_1_1gui_1_1scripting_1_1languages_1_1DefaultScriptLanguage.html#abea278dc8916c45c3da1e6774673a48c',1,'qupath::lib::gui::scripting::languages::DefaultScriptLanguage']]],
+  ['java_5ftokenizer_4',['JAVA_TOKENIZER',['../classqupath_1_1lib_1_1scripting_1_1languages_1_1AutoCompletions.html#aaf4897e7f30d444386fa2d970e8e5b0b',1,'qupath::lib::scripting::languages::AutoCompletions']]],
+  ['javadocitemtype_5',['JavadocItemType',['../enumqupath_1_1lib_1_1gui_1_1JavadocViewer_1_1JavadocSearch_1_1JavadocItemType.html',1,'qupath::lib::gui::JavadocViewer::JavadocSearch']]],
+  ['javadocviewer_6',['JavadocViewer',['../classqupath_1_1lib_1_1gui_1_1JavadocViewer.html',1,'qupath::lib::gui']]],
+  ['javadocviewer_2ejava_7',['JavadocViewer.java',['../JavadocViewer_8java.html',1,'']]],
+  ['jpeg_8',['JPEG',['../enumqupath_1_1lib_1_1images_1_1writers_1_1ome_1_1OMEPyramidWriter_1_1CompressionType.html#a06d17089fb36160daab217758431cc5f',1,'qupath::lib::images::writers::ome::OMEPyramidWriter::CompressionType']]],
+  ['jpegwriter_9',['JpegWriter',['../classqupath_1_1lib_1_1images_1_1writers_1_1JpegWriter.html',1,'qupath::lib::images::writers']]],
+  ['jpegwriter_2ejava_10',['JpegWriter.java',['../JpegWriter_8java.html',1,'']]],
+  ['json_11',['JSON',['../classqupath_1_1lib_1_1gui_1_1scripting_1_1syntax_1_1ScriptSyntaxProvider.html#a136c14a16462f8c49ecae5743f6a40b1',1,'qupath.lib.gui.scripting.syntax.ScriptSyntaxProvider.JSON'],['../classqupath_1_1lib_1_1gui_1_1scripting_1_1richtextfx_1_1stylers_1_1ScriptStylerProvider.html#a68b46c27856e61d93ce24fa776762fc0',1,'qupath.lib.gui.scripting.richtextfx.stylers.ScriptStylerProvider.JSON']]],
+  ['jsonimageserverbuilder_12',['JsonImageServerBuilder',['../classqupath_1_1lib_1_1images_1_1servers_1_1JsonImageServerBuilder.html',1,'qupath::lib::images::servers']]],
+  ['jsonimageserverbuilder_2ejava_13',['JsonImageServerBuilder.java',['../JsonImageServerBuilder_8java.html',1,'']]],
+  ['jsonlanguage_14',['JsonLanguage',['../classqupath_1_1lib_1_1gui_1_1scripting_1_1languages_1_1JsonLanguage.html',1,'qupath.lib.gui.scripting.languages.JsonLanguage'],['../classqupath_1_1lib_1_1gui_1_1scripting_1_1languages_1_1JsonLanguage.html#abc3a2c4329031276142041d0c7431049',1,'qupath.lib.gui.scripting.languages.JsonLanguage.JsonLanguage()']]],
+  ['jsonlanguage_2ejava_15',['JsonLanguage.java',['../JsonLanguage_8java.html',1,'']]],
+  ['jsonregion_16',['jsonRegion',['../classqupath_1_1lib_1_1images_1_1servers_1_1SparseImageServer_1_1Builder.html#a96e743dae9cd2f7f94504a627f7f3fbe',1,'qupath::lib::images::servers::SparseImageServer::Builder']]],
+  ['jsonstyler_17',['JsonStyler',['../classqupath_1_1lib_1_1gui_1_1scripting_1_1richtextfx_1_1stylers_1_1JsonStyler.html',1,'qupath::lib::gui::scripting::richtextfx::stylers']]],
+  ['jsonstyler_2ejava_18',['JsonStyler.java',['../JsonStyler_8java.html',1,'']]],
+  ['jsonsyntax_2ejava_19',['JsonSyntax.java',['../JsonSyntax_8java.html',1,'']]]
+];

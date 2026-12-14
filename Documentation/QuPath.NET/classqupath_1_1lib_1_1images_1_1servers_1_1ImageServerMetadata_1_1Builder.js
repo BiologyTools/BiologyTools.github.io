@@ -1,0 +1,26 @@
+var classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder =
+[
+    [ "Builder", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#aaa59102e1b9382a595307c64ac0631bf", null ],
+    [ "Builder", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a864b587c1e9360224a9dcff684acb55b", null ],
+    [ "Builder", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#adeea7294e50b1cbbd2b4e65c82437605", null ],
+    [ "build", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a165e32fa3bec184076cf43a691055a0d", null ],
+    [ "channels", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a0096b876a7ac887785cfcb3ed704e0fd", null ],
+    [ "channelType", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#adde301a3f04f4c727704630349669031", null ],
+    [ "classificationLabels", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#acc111f2a0cd1c82d1f412a9c22ee1bd5", null ],
+    [ "height", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#aba5e57c6a9fc4521d37d5cc09a7b6001", null ],
+    [ "levels", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a1002841acd23bfd68a0790707a65805a", null ],
+    [ "levelsFromDownsamples", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#abb87d9e7646f69c566337389ff7ec42c", null ],
+    [ "magnification", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a9dffca29b7e3309edb14cdfe28276775", null ],
+    [ "maxValue", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#abd228fee755efffc0549932953be7c58", null ],
+    [ "minValue", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#aa2452c7bfb9e4f2760a29251847ce410", null ],
+    [ "name", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a7ad977e5bab94d63b6db7b62557c7030", null ],
+    [ "pixelSizeMicrons", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a325b79e701f096fd88379e73da8f353a", null ],
+    [ "pixelType", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#aaa59eb61f47f63024a842e78bac48a3a", null ],
+    [ "preferredTileSize", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a3d40093965f74566aae16efa29ea25d6", null ],
+    [ "rgb", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a92776c4457c0667d41ed9a5b9bdd07a7", null ],
+    [ "sizeT", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a5ae8aad1aa1318b451ba6bd3fc4ad5ca", null ],
+    [ "sizeZ", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#abcb6e159a231e6d318efbefdb2033cd2", null ],
+    [ "timepoints", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#aad11d55a8e0ac78bc9a17e44b8881ae0", null ],
+    [ "width", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#ab90dc02b156e78123bb114d33b177407", null ],
+    [ "zSpacingMicrons", "classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a11f2501a84b100d16dfe106e356a877e", null ]
+];

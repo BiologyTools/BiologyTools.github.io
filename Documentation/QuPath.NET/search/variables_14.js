@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['uint16_0',['UINT16',['../enumqupath_1_1lib_1_1images_1_1servers_1_1PixelType.html#a846fd63eb4ef76042347f0729ceb9bb4',1,'qupath::lib::images::servers::PixelType']]],
+  ['uint32_1',['UINT32',['../enumqupath_1_1lib_1_1images_1_1servers_1_1PixelType.html#aefe18e59ab55dc9e547dac090c61b1d6',1,'qupath::lib::images::servers::PixelType']]],
+  ['uint8_2',['UINT8',['../enumqupath_1_1lib_1_1images_1_1servers_1_1PixelType.html#a0d4a4972320a6416826c8e428e1cf5f2',1,'qupath::lib::images::servers::PixelType']]],
+  ['uncompressed_3',['UNCOMPRESSED',['../enumqupath_1_1lib_1_1images_1_1writers_1_1ome_1_1OMEPyramidWriter_1_1CompressionType.html#afea9716dc6a6e4b23ddf318d6929c04e',1,'qupath::lib::images::writers::ome::OMEPyramidWriter::CompressionType']]],
+  ['uncompressed_5fsize_4',['UNCOMPRESSED_SIZE',['../enumqupath_1_1lib_1_1gui_1_1panes_1_1ImageDetailsPane_1_1ImageDetailRow.html#a7df1a0b67cdb5195bcab090e890c1c29',1,'qupath::lib::gui::panes::ImageDetailsPane::ImageDetailRow']]],
+  ['undo_5',['UNDO',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1EditMenuManager.html#a665e63431be4492ce83ce1ec089c5645',1,'qupath::lib::gui::Menus::EditMenuManager']]],
+  ['undoaction_6',['undoAction',['../classqupath_1_1lib_1_1gui_1_1scripting_1_1DefaultScriptEditor.html#a636aaf30d7576d31d57d9a56cfcb5039',1,'qupath::lib::gui::scripting::DefaultScriptEditor']]],
+  ['unknown_7',['UNKNOWN',['../classqupath_1_1lib_1_1common_1_1Version.html#abbb447aa0a15ebcf89a532386f113ced',1,'qupath.lib.common.Version.UNKNOWN'],['../enumqupath_1_1lib_1_1io_1_1UriUpdater_1_1UriStatus.html#a446b72eaf8bed4afef971b204c9b572b',1,'qupath.lib.io.UriUpdater.UriStatus.UNKNOWN'],['../enumqupath_1_1opencv_1_1tools_1_1NumpyTools_1_1FileType.html#a343a9b4caf62e590216fcb22d8ac043c',1,'qupath.opencv.tools.NumpyTools.FileType.UNKNOWN']]],
+  ['unknown_5flength_8',['UNKNOWN_LENGTH',['../classqupath_1_1opencv_1_1dnn_1_1DnnShape.html#aa665cea70ae8181dec6d1ab9ddcc4de0',1,'qupath::opencv::dnn::DnnShape']]],
+  ['unknown_5fshape_9',['UNKNOWN_SHAPE',['../classqupath_1_1opencv_1_1dnn_1_1DnnShape.html#a82655a2db45520dd1e8b1404e6266564',1,'qupath::opencv::dnn::DnnShape']]],
+  ['unknown_5fsize_10',['UNKNOWN_SIZE',['../classqupath_1_1opencv_1_1dnn_1_1DnnShape.html#a3a7e18bcc503e701a041ffb2e971f3cf',1,'qupath::opencv::dnn::DnnShape']]],
+  ['unlock_5fselected_5fobjects_11',['UNLOCK_SELECTED_OBJECTS',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1ObjectsMenuManager.html#a2177db9e7f1f6d8c110a919d29eee0df',1,'qupath::lib::gui::Menus::ObjectsMenuManager']]],
+  ['unlocked_12',['UNLOCKED',['../enumqupath_1_1lib_1_1objects_1_1PathObjectFilter.html#aafbf7653db193580d74285c6ba584540',1,'qupath::lib::objects::PathObjectFilter']]],
+  ['unset_13',['UNSET',['../enumqupath_1_1lib_1_1images_1_1ImageData_1_1ImageType.html#acd12b9b70abd3e294aa73f5684c2c440',1,'qupath::lib::images::ImageData::ImageType']]],
+  ['unsigned_5finteger_14',['UNSIGNED_INTEGER',['../enumqupath_1_1lib_1_1images_1_1servers_1_1PixelType_1_1PixelValueType.html#a485b4aa4b41da908f87c52a334d4516e',1,'qupath::lib::images::servers::PixelType::PixelValueType']]],
+  ['up_15',['UP',['../enumqupath_1_1opencv_1_1tools_1_1Thinning_1_1Direction.html#aac9d09a319e4be05e2823b1763613714',1,'qupath::opencv::tools::Thinning::Direction']]],
+  ['update_16',['UPDATE',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1HelpMenuManager.html#aca3fff094045e4210f6340a2177c039d',1,'qupath::lib::gui::Menus::HelpMenuManager']]],
+  ['uri_17',['URI',['../enumqupath_1_1lib_1_1gui_1_1panes_1_1ImageDetailsPane_1_1ImageDetailRow.html#a360232f209c590bc99fb7997e4c43519',1,'qupath::lib::gui::panes::ImageDetailsPane::ImageDetailRow']]]
+];

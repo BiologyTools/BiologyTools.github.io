@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['labeledimageserver_0',['LabeledImageServer',['../classqupath_1_1lib_1_1images_1_1servers_1_1LabeledImageServer.html',1,'qupath::lib::images::servers']]],
+  ['linecap_1',['LineCap',['../enumqupath_1_1lib_1_1plugins_1_1objects_1_1DilateAnnotationPlugin_1_1LineCap.html',1,'qupath::lib::plugins::objects::DilateAnnotationPlugin']]],
+  ['lineroi_2',['LineROI',['../classqupath_1_1lib_1_1roi_1_1LineROI.html',1,'qupath::lib::roi']]],
+  ['linetool_3',['LineTool',['../classqupath_1_1lib_1_1gui_1_1viewer_1_1tools_1_1LineTool.html',1,'qupath::lib::gui::viewer::tools']]],
+  ['listenerhandler_4',['ListenerHandler',['../interfacequpath_1_1lib_1_1gui_1_1viewer_1_1QuPathViewer_1_1ListenerHandler.html',1,'qupath::lib::gui::viewer::QuPathViewer']]],
+  ['loadresourcecommand_5',['LoadResourceCommand',['../classqupath_1_1process_1_1gui_1_1commands_1_1ui_1_1LoadResourceCommand.html',1,'qupath::process::gui::commands::ui']]],
+  ['localbinarypatterns_6',['LocalBinaryPatterns',['../classqupath_1_1lib_1_1analysis_1_1features_1_1LocalBinaryPatterns.html',1,'qupath::lib::analysis::features']]],
+  ['localbinarypatternsplugin_7',['LocalBinaryPatternsPlugin',['../classqupath_1_1lib_1_1algorithms_1_1LocalBinaryPatternsPlugin.html',1,'qupath::lib::algorithms']]],
+  ['localnormalization_8',['LocalNormalization',['../classqupath_1_1opencv_1_1tools_1_1LocalNormalization.html',1,'qupath::opencv::tools']]],
+  ['localnormalizationtype_9',['LocalNormalizationType',['../classqupath_1_1opencv_1_1tools_1_1LocalNormalization_1_1LocalNormalizationType.html',1,'qupath::opencv::tools::LocalNormalization']]],
+  ['locationstringfunction_10',['LocationStringFunction',['../interfacequpath_1_1lib_1_1gui_1_1viewer_1_1overlays_1_1AbstractOverlay_1_1LocationStringFunction.html',1,'qupath::lib::gui::viewer::overlays::AbstractOverlay']]],
+  ['loggingtools_11',['LoggingTools',['../classqupath_1_1lib_1_1scripting_1_1LoggingTools.html',1,'qupath::lib::scripting']]],
+  ['logisticregressionclassifier_12',['LogisticRegressionClassifier',['../classqupath_1_1opencv_1_1ml_1_1OpenCVClassifiers_1_1LogisticRegressionClassifier.html',1,'qupath::opencv::ml::OpenCVClassifiers']]],
+  ['loglevel_13',['LogLevel',['../enumqupath_1_1lib_1_1gui_1_1logging_1_1LogManager_1_1LogLevel.html',1,'qupath::lib::gui::logging::LogManager']]],
+  ['logmanager_14',['LogManager',['../classqupath_1_1lib_1_1gui_1_1logging_1_1LogManager.html',1,'qupath::lib::gui::logging']]],
+  ['logrankresult_15',['LogRankResult',['../classqupath_1_1lib_1_1analysis_1_1stats_1_1survival_1_1LogRankTest_1_1LogRankResult.html',1,'qupath::lib::analysis::stats::survival::LogRankTest']]],
+  ['logranktest_16',['LogRankTest',['../classqupath_1_1lib_1_1analysis_1_1stats_1_1survival_1_1LogRankTest.html',1,'qupath::lib::analysis::stats::survival']]],
+  ['logtools_17',['LogTools',['../classqupath_1_1lib_1_1common_1_1LogTools.html',1,'qupath::lib::common']]],
+  ['logviewercommand_18',['LogViewerCommand',['../classqupath_1_1lib_1_1gui_1_1commands_1_1LogViewerCommand.html',1,'qupath::lib::gui::commands']]]
+];

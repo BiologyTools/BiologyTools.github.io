@@ -1,0 +1,4 @@
+var AnnotationPane_8java =
+[
+    [ "qupath.lib.gui.panes.AnnotationPane", "classqupath_1_1lib_1_1gui_1_1panes_1_1AnnotationPane.html", "classqupath_1_1lib_1_1gui_1_1panes_1_1AnnotationPane" ]
+];

@@ -1,0 +1,28 @@
+var classqupath_1_1lib_1_1regions_1_1RegionRequest =
+[
+    [ "createAllRequests", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#af769caf3342c157a3340294a830dcc75", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a896888232f951d2799c3e589f074a7b4", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#ad820bac525b47d576c940f0cc3053564", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a6b9f589c2b3bca9216ee64c57b22fd97", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#afbd66b30738f65ff065f0fc39e91d207", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a3c959a2cea323e8375727ef09932c790", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a47433c8be01a746a4a0feb00cf61eb3f", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#adc7a9e2635f59a7c74e8a6af3c34595e", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a1e046eb19ec86fdb14953ce988007017", null ],
+    [ "createInstance", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a7f971999db01f118583a9295283f5e38", null ],
+    [ "equals", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a7a9f2e76f25b2df70f588af7e929d031", null ],
+    [ "getDownsample", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#abb111d6fdff8779f46ef2400cd51e0b7", null ],
+    [ "getPath", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a99a097b51dae9b0a1333d462028d88cf", null ],
+    [ "hashCode", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a9167beadbe1b815b78c0d0e452c2de61", null ],
+    [ "intersect2D", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#afd62f7f816c279f3dbcae669105acc88", null ],
+    [ "intersect2D", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#aa1061007d6097a50825abef1162b430b", null ],
+    [ "overlapsRequest", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#ad9dbff41e9d3dd4aba864be8b8943bcc", null ],
+    [ "pad2D", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#adec82b6e64f5e8d0dec6d400ee04fc8e", null ],
+    [ "pad2D", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a55d1e8da2776508f77e0d8fb6cbc9cd7", null ],
+    [ "toString", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a3cf312fa76748313601e745302441486", null ],
+    [ "translate", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a7f3a21f7cd023171c8c44f274049136c", null ],
+    [ "updateDownsample", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#ac6ebb0bb5f9be84df3d2170b57cb73b6", null ],
+    [ "updatePath", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#a08a6c591fbf49959c8e8be81feecc157", null ],
+    [ "updateT", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#ab50e42f71c9ff5f533c6e484ccbf5773", null ],
+    [ "updateZ", "classqupath_1_1lib_1_1regions_1_1RegionRequest.html#af19675b90e2219a983abc7644d567ec8", null ]
+];

@@ -1,0 +1,25 @@
+var classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder =
+[
+    [ "backend", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a1d8f23eb3a2520946c2ca42b3590bdc4", null ],
+    [ "build", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a51844079f513efd59e4d83cc499f7c90", null ],
+    [ "classification", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a55852c364a80620016e2db40686e5ea6", null ],
+    [ "config", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a307eada21939063ef3e45524a5491145", null ],
+    [ "config", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#afc0ebe2789fd7ca37a7fc213dd72dba0", null ],
+    [ "cpu", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a3b80782876fefba5e50047d192b32627", null ],
+    [ "cuda", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#ae3f93a42116b5b1ada69a3a3dab16e00", null ],
+    [ "cuda16", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a8eadc229f8c049c311fefbbf2421bed3", null ],
+    [ "detection", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#abe07bddadd97d3de5f66670eaf2f0fec", null ],
+    [ "framework", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#aed656e0ae155243fd2502e04439cf0ee", null ],
+    [ "mean", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a834ef90e32110629741ee9a10962163e", null ],
+    [ "modelType", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a992958cbfb5cbfdabe4d51a6297ccfdb", null ],
+    [ "name", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a8f1f20596c6605e572e49ee6d0d855b0", null ],
+    [ "opencl", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a2ee6c73c85c834d6e12f69914f5ad918", null ],
+    [ "opencl16", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a6bb80e2909bf93c58c00cc04051c7f36", null ],
+    [ "outputs", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a92aeff80dc8802814dd629d94ab8e56f", null ],
+    [ "outputs", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a52a29db7abc7faf196d4d95bcfdfa471", null ],
+    [ "scale", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#aac8f537aa8204904042e3b82050a2594", null ],
+    [ "segmentation", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#afda7df89207527779c9774720bc9f333", null ],
+    [ "size", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a47b914d9e327ca825e25012dd031e4eb", null ],
+    [ "size", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#a0bd2c670326e1c6ddf166e7889cc267f", null ],
+    [ "target", "classqupath_1_1opencv_1_1dnn_1_1OpenCVDnn_1_1Builder.html#aedcc84f0c4a557d225e467f5c175bc56", null ]
+];

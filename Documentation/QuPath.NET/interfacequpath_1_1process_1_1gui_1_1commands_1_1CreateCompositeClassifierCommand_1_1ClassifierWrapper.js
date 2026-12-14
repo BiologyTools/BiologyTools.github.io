@@ -1,0 +1,4 @@
+var interfacequpath_1_1process_1_1gui_1_1commands_1_1CreateCompositeClassifierCommand_1_1ClassifierWrapper =
+[
+    [ "getClassifier", "interfacequpath_1_1process_1_1gui_1_1commands_1_1CreateCompositeClassifierCommand_1_1ClassifierWrapper.html#a9daf79f6bc8367ef15352c9b88008974", null ]
+];

@@ -1,0 +1,5 @@
+var classqupath_1_1opencv_1_1ml_1_1OpenCVClassifiers_1_1LogisticRegressionClassifier =
+[
+    [ "Regularization", "enumqupath_1_1opencv_1_1ml_1_1OpenCVClassifiers_1_1LogisticRegressionClassifier_1_1Regularization.html", "enumqupath_1_1opencv_1_1ml_1_1OpenCVClassifiers_1_1LogisticRegressionClassifier_1_1Regularization" ],
+    [ "createTrainData", "classqupath_1_1opencv_1_1ml_1_1OpenCVClassifiers_1_1LogisticRegressionClassifier.html#a12ed0eb80b22b646bcf60aa6ead35308", null ]
+];

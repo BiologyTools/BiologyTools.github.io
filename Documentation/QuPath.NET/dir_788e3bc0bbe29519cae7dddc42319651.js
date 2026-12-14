@@ -1,0 +1,27 @@
+var dir_788e3bc0bbe29519cae7dddc42319651 =
+[
+    [ "classes", "dir_dc9134d1338312d709676d711febbf9a.html", "dir_dc9134d1338312d709676d711febbf9a" ],
+    [ "hierarchy", "dir_7824e5a0652202e79106b03d4d3585a6.html", "dir_7824e5a0652202e79106b03d4d3585a6" ],
+    [ "CellTools.java", "CellTools_8java.html", "CellTools_8java" ],
+    [ "DefaultPathObjectComparator.java", "DefaultPathObjectComparator_8java.html", "DefaultPathObjectComparator_8java" ],
+    [ "DefaultPathObjectConnectionGroup.java", "DefaultPathObjectConnectionGroup_8java.html", "DefaultPathObjectConnectionGroup_8java" ],
+    [ "MetadataMap.java", "MetadataMap_8java.html", null ],
+    [ "MetadataStore.java", "MetadataStore_8java.html", "MetadataStore_8java" ],
+    [ "package-info.java", "qupath-core_2src_2main_2java_2qupath_2lib_2objects_2package-info_8java.html", null ],
+    [ "PathAnnotationObject.java", "PathAnnotationObject_8java.html", "PathAnnotationObject_8java" ],
+    [ "PathCellObject.java", "PathCellObject_8java.html", "PathCellObject_8java" ],
+    [ "PathDetectionObject.java", "PathDetectionObject_8java.html", "PathDetectionObject_8java" ],
+    [ "PathObject.java", "PathObject_8java.html", "PathObject_8java" ],
+    [ "PathObjectConnectionGroup.java", "PathObjectConnectionGroup_8java.html", "PathObjectConnectionGroup_8java" ],
+    [ "PathObjectConnections.java", "PathObjectConnections_8java.html", "PathObjectConnections_8java" ],
+    [ "PathObjectFilter.java", "PathObjectFilter_8java.html", "PathObjectFilter_8java" ],
+    [ "PathObjectPredicates.java", "PathObjectPredicates_8java.html", "PathObjectPredicates_8java" ],
+    [ "PathObjectReader.java", "PathObjectReader_8java.html", "PathObjectReader_8java" ],
+    [ "PathObjects.java", "PathObjects_8java.html", "PathObjects_8java" ],
+    [ "PathObjectTools.java", "PathObjectTools_8java.html", "PathObjectTools_8java" ],
+    [ "PathROIObject.java", "PathROIObject_8java.html", "PathROIObject_8java" ],
+    [ "PathRootObject.java", "PathRootObject_8java.html", "PathRootObject_8java" ],
+    [ "PathTileObject.java", "PathTileObject_8java.html", "PathTileObject_8java" ],
+    [ "TemporaryObject.java", "TemporaryObject_8java.html", "TemporaryObject_8java" ],
+    [ "TMACoreObject.java", "TMACoreObject_8java.html", "TMACoreObject_8java" ]
+];

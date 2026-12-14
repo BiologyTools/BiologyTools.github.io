@@ -1,0 +1,6 @@
+var CreateRegionAnnotationsCommand_8java =
+[
+    [ "qupath.process.gui.commands.CreateRegionAnnotationsCommand", "classqupath_1_1process_1_1gui_1_1commands_1_1CreateRegionAnnotationsCommand.html", "classqupath_1_1process_1_1gui_1_1commands_1_1CreateRegionAnnotationsCommand" ],
+    [ "qupath.process.gui.commands.CreateRegionAnnotationsCommand.RegionMaker.RegionLocation", "enumqupath_1_1process_1_1gui_1_1commands_1_1CreateRegionAnnotationsCommand_1_1RegionMaker_1_1RegionLocation.html", "enumqupath_1_1process_1_1gui_1_1commands_1_1CreateRegionAnnotationsCommand_1_1RegionMaker_1_1RegionLocation" ],
+    [ "qupath.process.gui.commands.CreateRegionAnnotationsCommand.RegionMaker.RegionUnits", "enumqupath_1_1process_1_1gui_1_1commands_1_1CreateRegionAnnotationsCommand_1_1RegionMaker_1_1RegionUnits.html", "enumqupath_1_1process_1_1gui_1_1commands_1_1CreateRegionAnnotationsCommand_1_1RegionMaker_1_1RegionUnits" ]
+];

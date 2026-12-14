@@ -1,0 +1,5 @@
+var enumqupath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData_1_1ROICentroidMeasurementBuilder_1_1CentroidType =
+[
+    [ "X", "enumqupath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData_1_1ROICentroidMeasurementBuilder_1_1CentroidType.html#af2c36241b0772d4fd6f78115f66411c0", null ],
+    [ "Y", "enumqupath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData_1_1ROICentroidMeasurementBuilder_1_1CentroidType.html#ac3c00a1a87445ebbf77aef8fc9f6c2a8", null ]
+];

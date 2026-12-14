@@ -1,0 +1,7 @@
+var enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1ImageDataTransformerBuilder_1_1DefaultFeatureCb22b94721e88c1968244128f7f490abe =
+[
+    [ "toString", "enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1ImageDataTransformerBuilder_1_1DefaultFeatureCb22b94721e88c1968244128f7f490abe.html#a67b2cf560746cb24976509e3a7ab08d2", null ],
+    [ "GAUSSIAN_MEAN", "enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1ImageDataTransformerBuilder_1_1DefaultFeatureCb22b94721e88c1968244128f7f490abe.html#ad63f0e46ea17c1c7d398236d1dfc6e4e", null ],
+    [ "GAUSSIAN_MEAN_VARIANCE", "enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1ImageDataTransformerBuilder_1_1DefaultFeatureCb22b94721e88c1968244128f7f490abe.html#af947da5b3a8bf460de52ad0541e5c52f", null ],
+    [ "NONE", "enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1ImageDataTransformerBuilder_1_1DefaultFeatureCb22b94721e88c1968244128f7f490abe.html#afd03c38d196dd9bd0b28536801513c92", null ]
+];

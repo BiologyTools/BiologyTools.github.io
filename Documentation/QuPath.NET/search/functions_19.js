@@ -1,0 +1,13 @@
+var searchData=
+[
+  ['zeromeanunitvariance_0',['zeroMeanUnitVariance',['../classqupath_1_1opencv_1_1ops_1_1ImageOps_1_1Normalize.html#a6bfcb4c4b9b8e8679bf785d8b1dd8828',1,'qupath.opencv.ops.ImageOps.Normalize.zeroMeanUnitVariance(boolean perChannel)'],['../classqupath_1_1opencv_1_1ops_1_1ImageOps_1_1Normalize.html#a32d0aa602715d92dac51c09d2798cb3b',1,'qupath.opencv.ops.ImageOps.Normalize.zeroMeanUnitVariance(boolean perChannel, double eps)']]],
+  ['zoomin_1',['zoomIn',['../classqupath_1_1lib_1_1gui_1_1viewer_1_1QuPathViewer.html#a8162bf04ae5fe5c9a560c2b0c0924bc6',1,'qupath.lib.gui.viewer.QuPathViewer.zoomIn(int nSteps)'],['../classqupath_1_1lib_1_1gui_1_1viewer_1_1QuPathViewer.html#a81b82137540f3696c02c7be032934304',1,'qupath.lib.gui.viewer.QuPathViewer.zoomIn()']]],
+  ['zoomout_2',['zoomOut',['../classqupath_1_1lib_1_1gui_1_1viewer_1_1QuPathViewer.html#a02dc98d789830c535a040fe8c40a7f23',1,'qupath.lib.gui.viewer.QuPathViewer.zoomOut(int nSteps)'],['../classqupath_1_1lib_1_1gui_1_1viewer_1_1QuPathViewer.html#aba869d459551180b9fb8a741b1de9d1a',1,'qupath.lib.gui.viewer.QuPathViewer.zoomOut()']]],
+  ['zoomtofitproperty_3',['zoomToFitProperty',['../classqupath_1_1lib_1_1gui_1_1viewer_1_1QuPathViewer.html#abceffaa46fbb2d542ee74576dec82410',1,'qupath::lib::gui::viewer::QuPathViewer']]],
+  ['zpositionproperty_4',['zPositionProperty',['../classqupath_1_1lib_1_1gui_1_1viewer_1_1QuPathViewer.html#aa8d4396bbcc837f38fb380794dadda5b',1,'qupath::lib::gui::viewer::QuPathViewer']]],
+  ['zrange_5',['zRange',['../classqupath_1_1lib_1_1images_1_1writers_1_1TileExporter.html#a99c2e9cbfe53aedea4a93f08fa89e2e7',1,'qupath::lib::images::writers::TileExporter']]],
+  ['zslice_6',['zSlice',['../classqupath_1_1lib_1_1images_1_1writers_1_1ome_1_1OMEPyramidWriter_1_1Builder.html#a2052f0ee44823ee6ad55da2b29658043',1,'qupath::lib::images::writers::ome::OMEPyramidWriter::Builder']]],
+  ['zslices_7',['zSlices',['../classqupath_1_1lib_1_1images_1_1writers_1_1ome_1_1OMEPyramidWriter_1_1Builder.html#a22d857a248c6c67f657d5ca6df7ff397',1,'qupath::lib::images::writers::ome::OMEPyramidWriter::Builder']]],
+  ['zspacingcalibrated_8',['zSpacingCalibrated',['../classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata.html#a5bcba5e2c72ac658ce25e5c59af9a0f3',1,'qupath::lib::images::servers::ImageServerMetadata']]],
+  ['zspacingmicrons_9',['zSpacingMicrons',['../classqupath_1_1lib_1_1images_1_1servers_1_1ImageServerMetadata_1_1Builder.html#a11f2501a84b100d16dfe106e356a877e',1,'qupath.lib.images.servers.ImageServerMetadata.Builder.zSpacingMicrons()'],['../classqupath_1_1lib_1_1images_1_1servers_1_1PixelCalibration_1_1Builder.html#ad1564b1f89e364f29cf5f99d4cf57001',1,'qupath.lib.images.servers.PixelCalibration.Builder.zSpacingMicrons()']]]
+];

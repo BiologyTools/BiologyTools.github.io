@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['feature_0',['Feature',['../enumqupath_1_1lib_1_1algorithms_1_1IntensityFeaturesPlugin_1_1BasicFeatureComputer_1_1Feature.html',1,'qupath.lib.algorithms.IntensityFeaturesPlugin.BasicFeatureComputer.Feature'],['../enumqupath_1_1lib_1_1gui_1_1viewer_1_1recording_1_1ViewTrackerDataMaps_1_1Feature.html',1,'qupath.lib.gui.viewer.recording.ViewTrackerDataMaps.Feature']]],
+  ['featurecollection_1',['FeatureCollection',['../classqupath_1_1lib_1_1io_1_1FeatureCollection.html',1,'qupath::lib::io']]],
+  ['featurecolortransform_2',['FeatureColorTransform',['../interfacequpath_1_1lib_1_1algorithms_1_1IntensityFeaturesPlugin_1_1FeatureColorTransform.html',1,'qupath::lib::algorithms::IntensityFeaturesPlugin']]],
+  ['featurecolortransformenum_3',['FeatureColorTransformEnum',['../enumqupath_1_1lib_1_1algorithms_1_1IntensityFeaturesPlugin_1_1FeatureColorTransformEnum.html',1,'qupath::lib::algorithms::IntensityFeaturesPlugin']]],
+  ['featurecomputer_4',['FeatureComputer',['../interfacequpath_1_1lib_1_1algorithms_1_1IntensityFeaturesPlugin_1_1FeatureComputer.html',1,'qupath::lib::algorithms::IntensityFeaturesPlugin']]],
+  ['featurecomputerbuilder_5',['FeatureComputerBuilder',['../interfacequpath_1_1lib_1_1algorithms_1_1IntensityFeaturesPlugin_1_1FeatureComputerBuilder.html',1,'qupath::lib::algorithms::IntensityFeaturesPlugin']]],
+  ['featureextractor_6',['FeatureExtractor',['../interfacequpath_1_1opencv_1_1ml_1_1objects_1_1features_1_1FeatureExtractor.html',1,'qupath::opencv::ml::objects::features']]],
+  ['featureextractors_7',['FeatureExtractors',['../classqupath_1_1opencv_1_1ml_1_1objects_1_1features_1_1FeatureExtractors.html',1,'qupath::opencv::ml::objects::features']]],
+  ['featuremap_8',['FeatureMap',['../classqupath_1_1opencv_1_1tools_1_1MultiscaleFeatures_1_1MultiscaleResultsBuilder_1_1FeatureMap.html',1,'qupath::opencv::tools::MultiscaleFeatures::MultiscaleResultsBuilder']]],
+  ['featurepreprocessor_9',['FeaturePreprocessor',['../classqupath_1_1opencv_1_1ml_1_1FeaturePreprocessor.html',1,'qupath::opencv::ml']]],
+  ['fileformatinfo_10',['FileFormatInfo',['../classqupath_1_1lib_1_1images_1_1servers_1_1FileFormatInfo.html',1,'qupath::lib::images::servers']]],
+  ['filemenumanager_11',['FileMenuManager',['../classqupath_1_1lib_1_1gui_1_1Menus_1_1FileMenuManager.html',1,'qupath::lib::gui::Menus']]],
+  ['filetype_12',['FileType',['../enumqupath_1_1opencv_1_1tools_1_1NumpyTools_1_1FileType.html',1,'qupath::opencv::tools::NumpyTools']]],
+  ['fillannotationholesplugin_13',['FillAnnotationHolesPlugin',['../classqupath_1_1lib_1_1plugins_1_1objects_1_1FillAnnotationHolesPlugin.html',1,'qupath::lib::plugins::objects']]],
+  ['filterbordertype_14',['FilterBorderType',['../enumqupath_1_1opencv_1_1tools_1_1MultiscaleFeatures_1_1FilterBorderType.html',1,'qupath::opencv::tools::MultiscaleFeatures']]],
+  ['filters_15',['Filters',['../classqupath_1_1opencv_1_1ops_1_1ImageOps_1_1Filters.html',1,'qupath::opencv::ops::ImageOps']]],
+  ['findconvexhulldetectionsplugin_16',['FindConvexHullDetectionsPlugin',['../classqupath_1_1lib_1_1plugins_1_1objects_1_1FindConvexHullDetectionsPlugin.html',1,'qupath::lib::plugins::objects']]],
+  ['floatlist_17',['FloatList',['../classqupath_1_1lib_1_1measurements_1_1NumericMeasurementList_1_1FloatList.html',1,'qupath::lib::measurements::NumericMeasurementList']]],
+  ['fonts_18',['Fonts',['../enumqupath_1_1lib_1_1gui_1_1prefs_1_1QuPathStyleManager_1_1Fonts.html',1,'qupath::lib::gui::prefs::QuPathStyleManager']]],
+  ['fontsize_19',['FontSize',['../enumqupath_1_1lib_1_1gui_1_1prefs_1_1PathPrefs_1_1FontSize.html',1,'qupath::lib::gui::prefs::PathPrefs']]]
+];

@@ -1,0 +1,28 @@
+var classqupath_1_1opencv_1_1dnn_1_1DnnTools =
+[
+    [ "DNNLayer", "classqupath_1_1opencv_1_1dnn_1_1DnnTools_1_1DNNLayer.html", "classqupath_1_1opencv_1_1dnn_1_1DnnTools_1_1DNNLayer" ],
+    [ "blobFromImage", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#ade2d1b9dab365809f475d86ccf09334c", null ],
+    [ "blobFromImages", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a5cff064e93967dc23d8cd09a3b42d0ca", null ],
+    [ "blobFromImages", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#ad0f11dca64f72cdb32d3797456b335ee", null ],
+    [ "blobFromImages", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#abd66221f3b613d384cee62b1edb06651", null ],
+    [ "builder", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#adf13920a068f723dd61e910f204b23f8", null ],
+    [ "classify", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#aa301dc4c5a8cd1183e0e0358a0ab1fc8", null ],
+    [ "classify", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a913462cbf7d16fc18a7e27072de6d68c", null ],
+    [ "classify", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a77778a83a0c6e709707924bd3d87a98d", null ],
+    [ "detect", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#af41f68de9690fee002f5e66444523cb8", null ],
+    [ "detect", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a9853b583205030a7391213c48028de89", null ],
+    [ "getOutputLayerNames", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a7d8b04d94bfe580d18c2f11090fd16c9", null ],
+    [ "getOutputLayers", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#aa5afd3618d03a24b4fa222a6ecf8e629", null ],
+    [ "imagesFromBlob", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a27a9a9fb836a7a56138f1fb2dd1f9864", null ],
+    [ "isCudaAvailable", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#af69062393722c6ae075c3f0aed6fb5df", null ],
+    [ "parseLayers", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a60b7dfd7204656f18d9f73c388472e94", null ],
+    [ "parseShape", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a5c91dbf37c05c9259c134a351229cedb", null ],
+    [ "parseStrings", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a8625e94cc77ab1980e52eaefb6163df1", null ],
+    [ "readPatch", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a342bf98709b477b30f151bb1ae333fa1", null ],
+    [ "registerDnnModel", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a3509ab94a3382bc1ff7fbf6c8630ac14", null ],
+    [ "segment", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#af2281496c4c510a3e29fbed0fc84e2a6", null ],
+    [ "segment", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a2ea413504e72622e7b9e6be16ad1518d", null ],
+    [ "setUseCuda", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a481009043fd6683a74a776b9df0ca749", null ],
+    [ "summarize", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#adb960f9384cfa01a61b7c72522e54229", null ],
+    [ "useCuda", "classqupath_1_1opencv_1_1dnn_1_1DnnTools.html#a04083b4f3cce416185e1d23a1f15996b", null ]
+];

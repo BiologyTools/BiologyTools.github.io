@@ -1,0 +1,6 @@
+var ObservableMeasurementTableData_8java =
+[
+    [ "qupath.lib.gui.measure.ObservableMeasurementTableData", "classqupath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData.html", "classqupath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData" ],
+    [ "qupath.lib.gui.measure.ObservableMeasurementTableData.MeasurementBuilder< T >", "interfacequpath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData_1_1MeasurementBuilder.html", "interfacequpath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData_1_1MeasurementBuilder" ],
+    [ "qupath.lib.gui.measure.ObservableMeasurementTableData.ROICentroidMeasurementBuilder.CentroidType", "enumqupath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData_1_1ROICentroidMeasurementBuilder_1_1CentroidType.html", "enumqupath_1_1lib_1_1gui_1_1measure_1_1ObservableMeasurementTableData_1_1ROICentroidMeasurementBuilder_1_1CentroidType" ]
+];

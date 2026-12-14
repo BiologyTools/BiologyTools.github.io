@@ -1,0 +1,4 @@
+var ImageDataTransformerBuilder_8java =
+[
+    [ "qupath.process.gui.commands.ml.ImageDataTransformerBuilder.DefaultFeatureCalculatorBuilder.NormalizationType", "enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1ImageDataTransformerBuilder_1_1DefaultFeatureCb22b94721e88c1968244128f7f490abe.html", "enumqupath_1_1process_1_1gui_1_1commands_1_1ml_1_1ImageDataTransformerBuilder_1_1DefaultFeatureCb22b94721e88c1968244128f7f490abe" ]
+];
